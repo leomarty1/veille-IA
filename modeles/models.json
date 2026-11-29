@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "note": "Chaque chiffre porte sa source. official:true = publié par l'éditeur du modèle (ou par un autre éditeur reprenant un chiffre officiel) ; official:false = estimation tierce. Prix : tarif API standard en $ par million de tokens."
  },
  "families": {
@@ -1957,7 +1957,7 @@
    "family": "claude-opus",
    "replaces": "claude-opus-4-1",
    "date": "2025-11-24",
-   "status": "ga",
+   "status": "deprecated",
    "price_in": 5,
    "price_out": 25,
    "context_k": 200,
@@ -2005,10 +2005,12 @@
     "https://www.anthropic.com/news/claude-opus-4-5",
     "https://www.anthropic.com/news/claude-opus-4-6",
     "https://platform.claude.com/docs/en/models/opus-4-5/overview",
-    "https://platform.claude.com/docs/en/about-claude/pricing"
+    "https://platform.claude.com/docs/en/about-claude/pricing",
+    "https://platform.claude.com/docs/en/release-notes/overview#november-23-2026"
    ],
    "confidence": "verified",
-   "notes": "Baisse de prix de la gamme Opus : 15/75 $ -> 5/25 $. ID claude-opus-4-5-20251101."
+   "notes": "Baisse de prix de la gamme Opus : 15/75 $ -> 5/25 $. ID claude-opus-4-5-20251101. Déprécié le 23 nov. 2026, retrait de l'API Claude prévu le 22 janv. 2027 (migration conseillée vers Opus 5.5).",
+   "retire_date": "2027-01-22"
   },
   {
    "id": "deepseek-v3-2",

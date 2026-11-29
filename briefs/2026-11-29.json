@@ -1,0 +1,258 @@
+{
+ "schema": 2,
+ "date": "2026-11-29",
+ "period": "22 → 29 novembre 2026",
+ "title": "Claude transforme ses artefacts en applis de bureau ; aucun nouveau modèle cette semaine",
+ "description": "Veille IA du 22 au 29 novembre 2026 : artefacts installables comme applis, Claude Ship pour les demandes de modification de code, Claude Code 2.1.331 et 2.1.332, retrait annoncé d'Opus 4.5 et de GPT-5.6. Ce que ça change pour Lynxter.",
+ "lead": "Semaine sans nouveau modèle. Anthropic transforme les artefacts de Claude en applis de bureau et lance Claude Ship pour relire et corriger le code. Pour nous, une seule piste à tester, sans urgence.",
+ "actors_scanned": 9,
+ "en_30s": [
+  "<strong>Claude</strong> pour Mac et Windows peut installer un artefact comme une appli, avec sa fenêtre et son icône. C'est en test sur tous les forfaits.",
+  "<strong>Anthropic</strong> lance Claude Ship : Claude relit les propositions de code, les corrige et peut approuver les plus simples, selon des règles fixées par l'équipe.",
+  "Aucun nouveau modèle chez les cinq grands éditeurs. Opus 4.5 sera retiré en janvier, GPT-5.6 quitte ChatGPT le 23 décembre."
+ ],
+ "highlights": [
+  "Les artefacts de Claude s'installent comme des applis de bureau",
+  "Claude Ship relit, corrige et approuve les propositions de code",
+  "Aucun nouveau modèle ; Opus 4.5 et GPT-5.6 sur le départ"
+ ],
+ "pour_lynxter": [
+  {
+   "verdict": "a-tester",
+   "titre": "Installer comme appli un artefact déjà utile, sans données sensibles",
+   "pourquoi": "Un artefact utilisé souvent peut s'ouvrir dans sa propre fenêtre et envoyer des notifications. Garder l'accès complet à l'ordinateur désactivé. Ce niveau laisse l'appli lire, modifier ou supprimer des fichiers sans redemander. Les requêtes de l'appli comptent dans le quota du forfait.",
+   "qui": "Utilisateurs de Claude pour Mac ou Windows",
+   "charte": "ok",
+   "items": [
+    "2026-11-29-claude-artefacts-applis-bureau"
+   ]
+  },
+  {
+   "verdict": "a-surveiller",
+   "titre": "Claude Ship, pour la relecture du code de l'équipe développement",
+   "pourquoi": "Claude Ship relit les propositions de code, corrige les tests qui échouent et applique une règle d'approbation écrite par l'équipe. C'est en test. À regarder si notre code est hébergé sur GitHub, ce qui reste à confirmer. Aucune action maintenant.",
+   "qui": "Équipe développement",
+   "charte": "ok",
+   "items": [
+    "2026-11-29-claude-ship"
+   ]
+  },
+  {
+   "verdict": "rien",
+   "titre": "Retraits d'Opus 4.5 et de GPT-5.6, mise à jour de Claude Code : rien à changer",
+   "pourquoi": "Nos routines tournent sur Opus 5.5, pas sur Opus 4.5. ChatGPT reste limité aux données publiques. Les versions 2.1.331 et 2.1.332 de Claude Code corrigent surtout des bugs, sans faille de sécurité annoncée : la mise à jour habituelle suffit.",
+   "qui": "—",
+   "charte": null,
+   "items": [
+    "2026-11-29-opus-4-5-retrait-janvier",
+    "2026-11-29-chatgpt-gpt-5-6-retrait",
+    "2026-11-29-claude-code-2-1-331-332"
+   ]
+  }
+ ],
+ "modeles": [],
+ "items": [
+  {
+   "slug": "2026-11-29-claude-artefacts-applis-bureau",
+   "actor": "Anthropic",
+   "tag": "lynxter",
+   "theme": "outils",
+   "date": "2026-11-24",
+   "title": "Les artefacts de Claude s'installent comme des applis de bureau",
+   "resume": "Dans Claude pour Mac et Windows, un artefact peut devenir une appli avec son icône et sa fenêtre. Elle peut utiliser Claude et nos connecteurs, et se met à jour quand l'artefact change. Trois niveaux d'autorisation existent, du simple navigateur à l'accès complet à l'ordinateur.",
+   "pour_nous": {
+    "verdict": "a-tester",
+    "texte": "Essayer sur un artefact déjà utilisé, sans données sensibles, en laissant l'accès complet désactivé."
+   },
+   "chiffres": [
+    "En test (bêta) sur tous les forfaits ; actif par défaut sur Team, accès complet désactivé ; désactivé sur Enterprise jusqu'à ce qu'un propriétaire l'active",
+    "Trois niveaux : par défaut (comme dans un navigateur), autorisations d'appli (notifications, raccourcis, fenêtres au premier plan), accès complet (lancer des programmes, lire, modifier ou supprimer des fichiers)",
+    "L'autorisation ne vaut que pour la version installée : Claude redemande après chaque mise à jour",
+    "Accès complet possible seulement pour ses propres applis ou, sur Team et Enterprise, celles de son organisation ; Anthropic ne vérifie pas les applis",
+    "Connexion internet et compte Claude nécessaires ; Claude Docs, Slides et Sheets ne s'installent pas"
+   ],
+   "sources": [
+    {
+     "label": "claude.com — Turn artifacts into Mac and Windows apps",
+     "url": "https://claude.com/resources/articles/install-as-app",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-11-29-claude-ship",
+   "actor": "Anthropic",
+   "tag": "useful",
+   "theme": "outils",
+   "date": "2026-11-23",
+   "title": "Claude Ship : Claude relit, corrige et approuve les propositions de code",
+   "resume": "Anthropic lance Claude Ship, en test. Claude relit chaque proposition de code, corrige les tests qui échouent et applique une règle d'approbation écrite par l'équipe. Les modifications sensibles peuvent toujours exiger l'accord d'une personne.",
+   "pour_nous": {
+    "verdict": "a-surveiller",
+    "texte": "À regarder pour l'équipe développement si notre code est sur GitHub, ce qui reste à confirmer."
+   },
+   "chiffres": [
+    "Trois briques : Code Review (déjà disponible), PR Steward et Claude Approvals (en bêta)",
+    "PR Steward ne fusionne ni n'approuve ; il commente chaque correction avec la façon de l'annuler ; <code>@claude stop</code> l'arrête",
+    "Claude Approvals lit une règle écrite dans un fichier du dépôt ; Anthropic conseille de commencer en mode observation",
+    "Côté développeur : commande <code>/ship</code> dans Claude Code ; côté administrateur : activation par dépôt, niveau de relecture et plafond de dépense",
+    "Selon Anthropic, dans l'équipe Claude Code, les modifications fusionnées ont plus que doublé de juin à septembre, et la part annulée a baissé de plus de 40 %"
+   ],
+   "sources": [
+    {
+     "label": "claude.com — Introducing Claude Ship",
+     "url": "https://claude.com/resources/articles/introducing-claude-ship",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-11-29-claude-code-2-1-331-332",
+   "actor": "Anthropic",
+   "tag": "useful",
+   "theme": "outils",
+   "date": "2026-11-25",
+   "title": "Claude Code 2.1.331 et 2.1.332 : surtout des corrections, rien d'urgent",
+   "resume": "Deux versions de Claude Code sortent les 23 et 25 novembre. Elles corrigent de nombreux blocages et accélèrent l'extension pour l'éditeur de code de Microsoft. Aucune faille de sécurité n'est annoncée.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "La mise à jour habituelle suffit."
+   },
+   "chiffres": [
+    "2.1.331 (23 nov.) : la notification d'une tâche planifiée indique bien si un envoi vers le téléphone a été demandé",
+    "2.1.331 : <code>claude doctor</code> vérifie si l'API répond ; corrections pour <code>/compact</code>, <code>/loop</code> et les sessions dans le cloud",
+    "2.1.331 : à partir du 30 novembre, les catalogues de plugins déclarés par l'administrateur se mettent à jour seuls ; <code>\"autoUpdate\": false</code> pour l'éviter",
+    "2.1.332 (25 nov.) : sur macOS, le pilotage de l'ordinateur suit des règles de sécurité plus strictes : certaines actions sont refusées",
+    "2.1.332 : <code>/schedule</code> parle désormais de « cloud scheduled task » au lieu de « routine » ; <code>/routines</code> fonctionne toujours"
+   ],
+   "sources": [
+    {
+     "label": "code.claude.com — changelog 2.1.331",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-331",
+     "primary": true
+    },
+    {
+     "label": "code.claude.com — changelog 2.1.332",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-332",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-11-29-opus-4-5-retrait-janvier",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "modeles",
+   "date": "2026-11-23",
+   "title": "Claude Opus 4.5 sera retiré le 22 janvier 2027",
+   "resume": "Anthropic annonce la fin d'Opus 4.5 sur son API le 22 janvier 2027. Il conseille de passer à Opus 5.5, que nous utilisons déjà.",
+   "sources": [
+    {
+     "label": "platform.claude.com — release notes 23 nov.",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#november-23-2026",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-11-29-claude-mcp-skills-taches",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-11-24",
+   "title": "Les connecteurs de Claude peuvent fournir leurs propres Skills",
+   "resume": "Un connecteur MCP peut désormais livrer des Skills avec ses outils, en test. Il peut aussi mener des tâches longues et poser des questions en cours de route.",
+   "sources": [
+    {
+     "label": "claude.com — MCP servers can now ship skills",
+     "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-11-29-claude-garde-fous-zero-retention",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "entreprise",
+   "date": "2026-11-23",
+   "title": "Zéro rétention et garde-fous renforcés pour les grandes entreprises",
+   "resume": "Anthropic ouvre en test des garde-fous contre les abus compatibles avec la zéro rétention. Les copies chiffrées des échanges restent dans le compte cloud du client.",
+   "sources": [
+    {
+     "label": "claude.com — Enterprise Frontier Safeguards",
+     "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+     "primary": true
+    },
+    {
+     "label": "platform.claude.com — release notes 23 nov.",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#november-23-2026",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-11-29-chatgpt-gpt-5-6-retrait",
+   "actor": "OpenAI",
+   "tag": "info",
+   "theme": "modeles",
+   "date": "2026-11-23",
+   "title": "GPT-6.2 Sol arrive dans ChatGPT ; GPT-5.6 part le 23 décembre",
+   "resume": "GPT-6.2 Sol devient disponible pour tous les abonnés payants de ChatGPT. GPT-5.6 Sol et Terra quitteront ChatGPT et Codex le 23 décembre.",
+   "sources": [
+    {
+     "label": "9to5mac.com",
+     "url": "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/",
+     "primary": false
+    },
+    {
+     "label": "androidheadlines.com",
+     "url": "https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html",
+     "primary": false
+    }
+   ],
+   "has_primary": false
+  }
+ ],
+ "rien_de_notable": [
+  "Google DeepMind (aucun nouveau modèle dans la fenêtre)",
+  "Mistral (aucune annonce officielle trouvée ; site injoignable depuis la session)",
+  "Meta (aucune annonce dans la fenêtre)",
+  "DeepSeek",
+  "Qwen",
+  "xAI",
+  "Cursor"
+ ],
+ "sources_footer": [
+  {
+   "label": "claude.com — artefacts installables",
+   "url": "https://claude.com/resources/articles/install-as-app"
+  },
+  {
+   "label": "claude.com — Claude Ship",
+   "url": "https://claude.com/resources/articles/introducing-claude-ship"
+  },
+  {
+   "label": "code.claude.com/changelog",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-332"
+  },
+  {
+   "label": "platform.claude.com — release notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#november-23-2026"
+  },
+  {
+   "label": "9to5mac.com — GPT-6.2 Sol et retrait de GPT-5.6",
+   "url": "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/"
+  }
+ ],
+ "prev": {
+  "href": "2026-11-22.html",
+  "title": "OpenAI sort GPT-6.2, Google sort Gemini 4 Neon ; Claude Code durcit sa sécurité"
+ }
+}

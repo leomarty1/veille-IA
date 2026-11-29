@@ -654,6 +654,15 @@
         "mode rapide"
       ],
       "def": "Option payante où le modèle écrit sa réponse plus vite, contre un prix par token plus élevé."
+    },
+    {
+      "id": "artefact",
+      "label": "Artefact",
+      "match": [
+        "artefacts",
+        "artefact"
+      ],
+      "def": "Petite page ou application que Claude crée dans la conversation : tableau, graphique, outil interactif, qu'on peut partager."
     }
   ]
 }

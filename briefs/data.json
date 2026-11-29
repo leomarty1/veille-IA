@@ -1,6 +1,81 @@
 {
   "briefs": [
     {
+      "date": "2026-11-29",
+      "filename": "2026-11-29.html",
+      "items_count": 7,
+      "by_tag": {
+        "lynxter": 1,
+        "useful": 2,
+        "info": 4
+      },
+      "by_actor": {
+        "Anthropic": 6,
+        "OpenAI": 1,
+        "Google": 0,
+        "Meta": 0,
+        "Mistral": 0
+      },
+      "mode": "hebdomadaire",
+      "title": "Claude transforme ses artefacts en applis de bureau ; aucun nouveau modèle cette semaine",
+      "highlights": [
+        "Les artefacts de Claude s'installent comme des applis de bureau",
+        "Claude Ship relit, corrige et approuve les propositions de code",
+        "Aucun nouveau modèle ; Opus 4.5 et GPT-5.6 sur le départ"
+      ],
+      "items": [
+        {
+          "slug": "2026-11-29-claude-artefacts-applis-bureau",
+          "title": "Les artefacts de Claude s'installent comme des applis de bureau",
+          "primary_url": "https://claude.com/resources/articles/install-as-app",
+          "tag": "lynxter",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-11-29-claude-ship",
+          "title": "Claude Ship : Claude relit, corrige et approuve les propositions de code",
+          "primary_url": "https://claude.com/resources/articles/introducing-claude-ship",
+          "tag": "useful",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-11-29-claude-code-2-1-331-332",
+          "title": "Claude Code 2.1.331 et 2.1.332 : surtout des corrections, rien d'urgent",
+          "primary_url": "https://code.claude.com/docs/en/changelog#2-1-331",
+          "tag": "useful",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-11-29-opus-4-5-retrait-janvier",
+          "title": "Claude Opus 4.5 sera retiré le 22 janvier 2027",
+          "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#november-23-2026",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-11-29-claude-mcp-skills-taches",
+          "title": "Les connecteurs de Claude peuvent fournir leurs propres Skills",
+          "primary_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-11-29-claude-garde-fous-zero-retention",
+          "title": "Zéro rétention et garde-fous renforcés pour les grandes entreprises",
+          "primary_url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-11-29-chatgpt-gpt-5-6-retrait",
+          "title": "GPT-6.2 Sol arrive dans ChatGPT ; GPT-5.6 part le 23 décembre",
+          "primary_url": "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/",
+          "tag": "info",
+          "actor": "OpenAI"
+        }
+      ]
+    },
+    {
       "date": "2026-11-22",
       "filename": "2026-11-22.html",
       "items_count": 5,
