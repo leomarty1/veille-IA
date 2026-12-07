@@ -663,6 +663,34 @@
         "artefact"
       ],
       "def": "Petite page ou application que Claude crée dans la conversation : tableau, graphique, outil interactif, qu'on peut partager."
+    },
+    {
+      "id": "nist",
+      "label": "NIST",
+      "match": [
+        "NIST"
+      ],
+      "cs": true,
+      "def": "Institut américain des normes. Il publie notamment les méthodes de chiffrement recommandées, dont les nouvelles normes post-quantiques."
+    },
+    {
+      "id": "post-quantique",
+      "label": "Chiffrement post-quantique",
+      "match": [
+        "chiffrement post-quantique",
+        "post-quantiques",
+        "post-quantique"
+      ],
+      "def": "Méthodes de chiffrement conçues pour résister aux futurs ordinateurs quantiques, qui pourraient casser les protections actuelles d’internet."
+    },
+    {
+      "id": "a3b",
+      "label": "A3B (dans un nom de modèle)",
+      "match": [
+        "A3B"
+      ],
+      "cs": true,
+      "def": "Indique que seuls 3 milliards de paramètres travaillent à chaque mot, même si le modèle en compte beaucoup plus au total."
     }
   ]
 }

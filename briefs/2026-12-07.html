@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Design ferme son ancien site le 14 décembre ; deux modèles ouverts à suivre — Veille IA Lynxter</title>
+<meta name="description" content="Veille IA du 29 novembre au 7 décembre 2026 : Claude Design intégré à Claude, Claude Code 2.1.333 à 2.1.337, alerte d'Anthropic et OpenAI sur le chiffrement, Qwen4-35B-A3B et Clipstral en modèles ouverts, Gemini 4 Live. Ce que ça change pour Lynxter.">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/v2.css">
+<script>(function(){var t=null;try{t=localStorage.getItem('veille-ia-theme');}catch(e){}if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t==='dark')document.documentElement.classList.add('dark');})();</script>
+</head>
+<body>
+
+<div class="read-progress"></div>
+
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <a class="brand" href="../"><span class="brand-dot"></span>LYNXTER<span class="brand-divider"></span>VEILLE IA</a>
+    <nav class="nav-primary">
+      <a href="../">Accueil</a>
+      <a href="../briefs/" class="active">Briefs</a>
+      <a href="../modeles/">Modèles</a>
+      <a href="../lexique/">Lexique</a>
+      <a href="../methodo/">Méthodo</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Basculer thème sombre/clair">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a class="icon-btn" href="https://github.com/leomarty1/veille-IA" target="_blank" rel="noopener" aria-label="Code source GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2 1-.3 2-.4 3-.4s2 .1 3 .4c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="b2">
+  <div class="breadcrumb" style="margin-top:32px">
+    <a href="../">Accueil</a><span class="breadcrumb-sep">/</span><a href="./">Briefs</a><span class="breadcrumb-sep">/</span><span class="current">2026-12-07</span>
+  </div>
+
+  <header class="b2-head">
+    <p class="b2-kicker">Veille IA · 29 novembre → 7 décembre 2026</p>
+    <h1 class="b2-title">Claude Design ferme son ancien site le 14 décembre ; deux modèles ouverts à suivre</h1>
+    <p class="b2-lead">Semaine sans nouveau grand modèle chez Anthropic et OpenAI. Les deux éditeurs alertent sur des faiblesses du chiffrement trouvées par leurs IA. Pour nous, une action simple : récupérer d'éventuels projets Claude Design avant le 14 décembre. Deux <span class="term" tabindex="0" data-def="Modèle téléchargeable : on peut le faire tourner sur ses propres serveurs, sans envoyer de données à l'éditeur.">modèles ouverts</span> sont à garder en tête pour l'<span class="term" tabindex="0" data-def="Serveurs Lynxter (prévus) où faire tourner des modèles ouverts : la seule voie prévue pour les données sensibles.">infrastructure locale</span>.</p>
+    <ul class="b2-meta"><li>12 annonces retenues</li><li>10 éditeurs suivis</li><li>Lecture : ~4 min</li><li><a href="../modeles/">Comparateur de modèles</a></li></ul>
+  </header>
+
+  <section class="b2-section" id="en-30-secondes">
+    <h2 class="b2-h2">En 30 secondes</h2>
+    <div class="b2-30s"><ol>
+      <li><strong>Anthropic</strong> et <strong>OpenAI</strong> ont trouvé, avec des modèles non publiés, des faiblesses dans une partie du chiffrement d'internet. Pas de menace immédiate selon eux, mais ils avancent leur passage au <span class="term" tabindex="0" data-def="Méthodes de chiffrement conçues pour résister aux futurs ordinateurs quantiques, qui pourraient casser les protections actuelles d’internet.">chiffrement post-quantique</span> au premier semestre 2027.</li>
+      <li><strong>Claude Design</strong> est maintenant intégré à Claude : son ancien site ferme le 14 décembre. <span class="term" tabindex="0" data-def="Assistant d'Anthropic qui travaille dans un terminal ou un éditeur : code, fichiers, automatisations.">Claude Code</span> passe de 2.1.333 à 2.1.337, sans faille de sécurité annoncée.</li>
+      <li>Côté modèles ouverts, <strong>Alibaba</strong> publie Qwen4-35B-<span class="term" tabindex="0" data-def="Indique que seuls 3 milliards de paramètres travaillent à chaque mot, même si le modèle en compte beaucoup plus au total.">A3B</span> et <strong>Mistral</strong> publie Clipstral, pour chercher dans des images et des vidéos. <strong>Google</strong> lance Gemini 4 Live, sa voix en temps réel.</li>
+    </ol></div>
+  </section>
+
+  <section class="b2-section" id="pour-lynxter">
+    <h2 class="b2-h2">Pour Lynxter cette semaine</h2>
+    <p class="b2-sub">Ce que ces annonces changent pour nous. Propositions à valider : rien n'est engagé sans feu vert.</p>
+    <ul class="b2-lx">
+<li class="b2-lx-row">
+    <span class="verdict v-faire">À faire</span>
+    <div>
+      <h3>Récupérer d'éventuels projets Claude Design avant le 14 décembre</h3>
+      <p>Claude Design est désormais intégré à Claude. Son ancien site séparé ferme le 14 décembre. Si l'un de nous y a des projets, il faut les déplacer ou les télécharger avant cette date. Sinon, il n'y a rien à faire.</p>
+      <div class="b2-lx-foot"><span><b>Qui :</b> Utilisateurs de Claude Design, s'il y en a</span><span><span class="charte ch-ok" title="Autorisé par la charte : données publiques et données internes anonymisées">Autorisé</span></span><span><a href="#2026-12-07-claude-design-integre-claude">Voir l'annonce ↓</a></span></div>
+    </div>
+  </li>
+<li class="b2-lx-row">
+    <span class="verdict v-surveiller">À surveiller</span>
+    <div>
+      <h3>Deux modèles ouverts à garder en tête pour l'infrastructure locale</h3>
+      <p>Qwen4-35B-A3B, sous licence libre, ne fait travailler que 3 <span class="term" tabindex="0" data-def="Taille d'un modèle, en milliards (« 30B »). Plus il y en a, plus il faut de matériel pour le faire tourner.">milliards de paramètres</span> à chaque mot : il vise des machines modestes. Clipstral, de Mistral, retrouve des images ou des vidéos à partir d'une question et tient sur une seule carte graphique. Aucune action maintenant.</p>
+      <div class="b2-lx-foot"><span><b>Qui :</b> Direction, développement</span><span><span class="charte ch-local" title="Modèle ouvert : candidat pour la future infrastructure locale Lynxter (seule voie prévue pour les données sensibles)">Infra locale ?</span></span><span><a href="#2026-12-07-qwen4-35b-a3b">Voir l'annonce ↓</a></span></div>
+    </div>
+  </li>
+<li class="b2-lx-row">
+    <span class="verdict v-rien">Rien à faire</span>
+    <div>
+      <h3>Claude Code, retrait de Sonnet 4.5, alerte sur le chiffrement : rien à changer</h3>
+      <p>Les versions 2.1.333 à 2.1.337 de Claude Code n'annoncent aucune faille corrigée : la mise à jour habituelle suffit. Nos <span class="term" tabindex="0" data-def="Tâche Claude planifiée qui tourne seule dans le cloud, sans PC allumé (ce brief en est une).">routines</span> tournent sur Opus 5.5, pas sur Sonnet 4.5. L'alerte sur le chiffrement ne demande aucune action liée à nos outils d'IA.</p>
+      <div class="b2-lx-foot"><span><b>Qui :</b> —</span><span><a href="#2026-12-07-claude-code-2-1-333-337">Voir l'annonce ↓</a></span></div>
+    </div>
+  </li>
+    </ul>
+  </section>
+
+  <section class="b2-section" id="modeles">
+    <h2 class="b2-h2">Les modèles de la semaine</h2>
+    <p class="b2-sub">Chaque nouveau modèle face à celui qu'il remplace, sur les tests publiés par son éditeur. Prix en dollars pour un million de <span class="term" tabindex="0" data-def="Morceau de mot (environ ¾ d'un mot). C'est l'unité que les IA lisent, écrivent et facturent.">tokens</span>. <a href="../modeles/">Tous les modèles →</a></p>
+    <div class="b2-models">
+<article class="b2-model" id="2026-12-07-qwen4-35b-a3b">
+  <div class="b2-model-head">
+    <h3><span class="b2-actor a-other"><i></i></span>Qwen4-35B-A3B</h3>
+    <span class="replaces">nouvelle gamme · sorti le 4 déc. 2026</span>
+  </div>
+  <p class="plain">Premier modèle ouvert de la génération Qwen 4. Il a 35 milliards de paramètres, mais seuls 3 milliards travaillent à chaque mot : il demande donc moins de calcul. Il lit textes et images. Aucun score officiel lisible pour le comparer.</p>
+  <ul class="b2-facts"><li><span class="k">Prix (lecture / écriture)</span><span class="v">non publié</span></li><li><span class="k"><span class="term" tabindex="0" data-def="Quantité de texte que le modèle garde en tête d'un coup. 1 million de tokens ≈ 1 500 pages.">Mémoire de travail</span></span><span class="v">1 M tokens</span></li><li><span class="k">Disponibilité</span><span class="v">Disponible</span></li><li><span class="k">Chez Lynxter</span><span class="v"><span class="charte ch-local" title="Modèle ouvert : candidat pour la future infrastructure locale Lynxter (seule voie prévue pour les données sensibles)">Infra locale ?</span></span></li></ul>
+  <p class="b2-quiet">Aucun score officiel publié pour ce modèle.</p>
+  <div class="b2-forus"><span class="verdict v-surveiller">À surveiller</span><p>Candidat pour la future infrastructure locale, mémoire nécessaire à vérifier.</p></div>
+  <details><summary>Les chiffres</summary><ul><li>35 milliards de paramètres (3 milliards actifs), plus 20 milliards pour un lexique de groupes de mots et 2 milliards pour prédire plusieurs mots à la fois : 57 milliards au total selon Hugging Face</li><li>Mémoire de travail : 1 048 576 tokens</li><li>Architecture <span class="term" tabindex="0" data-def="Architecture où seule une partie du modèle travaille à chaque mot : plus rapide et moins cher à faire tourner.">MoE</span> : 256 experts, dont 9 actifs à chaque mot</li><li>Outils locaux cités par la fiche : llama.cpp, Ollama, LM Studio ; versions compressées en 4 bits</li><li>Le tableau de scores officiel est publié en image : non repris ici</li><li>Date : « décembre 2026 » sur la fiche officielle ; 4 décembre selon MarkTechPost</li></ul></details>
+  <p class="b2-src">Sources : <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">huggingface.co — Qwen/Qwen4-35B-A3B (fiche officielle)</a> · <a href="https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/" target="_blank" rel="noopener">marktechpost.com — Alibaba Qwen4-35B-A3B</a> <span class="est">(presse)</span></p>
+</article>
+<article class="b2-model" id="2026-12-07-mistral-clipstral">
+  <div class="b2-model-head">
+    <h3><span class="b2-actor a-other"><i></i></span>Mistral Multimodal Embed (Clipstral)</h3>
+    <span class="replaces">nouvelle gamme · sorti le 30 nov. 2026</span>
+  </div>
+  <p class="plain">Petit modèle ouvert de Mistral qui ne rédige pas : il sert à retrouver des images, des vidéos courtes ou des textes à partir d'une question. Selon Mistral, il fait mieux que des modèles ouverts plus gros sur la recherche d'images et de vidéos.</p>
+  <ul class="b2-facts"><li><span class="k">Prix (lecture / écriture)</span><span class="v">non publié</span></li><li><span class="k">Mémoire de travail</span><span class="v">non communiqué</span></li><li><span class="k">Disponibilité</span><span class="v">Disponible</span></li><li><span class="k">Chez Lynxter</span><span class="v"><span class="charte ch-ok" title="Autorisé par la charte : données publiques et données internes anonymisées">Autorisé</span></span></li></ul>
+  <div class="viz" id="m1"><ul class="cmp-vs" style="margin-top:10px"><li><span>Recherche d’images (moyenne Mistral)</span><span><b>80,2</b> R@1</span></li><li><span>Recherche de vidéos (moyenne Mistral)</span><span><b>64</b> R@1</span></li></ul><details class="viz-data"><summary>Voir les données</summary>
+<div class="cmp-table-wrap"><table class="cmp-table" style="min-width:0"><caption class="viz-note" style="caption-side:bottom;text-align:left;padding:8px 12px">Scores publiés par l'éditeur.</caption>
+<thead><tr><th>Test</th><th class="n">—</th><th class="n">Mistral Multimodal Embed (Clipstral)</th><th class="n">Écart</th></tr></thead>
+<tbody><tr><td>Recherche d’images (moyenne Mistral)</td><td class="n">—</td><td class="n">80,2</td><td class="n">—</td></tr><tr><td>Recherche de vidéos (moyenne Mistral)</td><td class="n">—</td><td class="n">64</td><td class="n">—</td></tr></tbody></table></div></details></div>
+  <div class="b2-forus"><span class="verdict v-surveiller">À surveiller</span><p>Brique possible pour l'infrastructure locale ; Mistral est autorisé par notre <span class="term" tabindex="0" data-def="Nos règles internes d'usage de l'IA : quelles données, dans quels outils.">charte</span>.</p></div>
+  <details><summary>Les chiffres</summary><ul><li>Recherche d'images (R@1 moyen) : 80,2, contre 77,5 pour Qwen3-VL-Embedding-2B (2,1 milliards de paramètres), selon Mistral</li><li>Recherche de vidéos : 64,0, contre 61,9 pour le même modèle</li><li>Matériel : une carte NVIDIA H100 ou H200, sur site ou en cloud privé</li><li>Poids sur Hugging Face ; adaptation possible avec Mistral Forge</li><li>Limites selon DataCamp : vidéos d'environ une minute, une entrée à la fois, pas de documents scannés</li></ul></details>
+  <p class="b2-src">Sources : <a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">mistral.ai — Introducing Mistral Multimodal Embed</a> · <a href="https://www.datacamp.com/blog/mistral-clipstral" target="_blank" rel="noopener">datacamp.com — Mistral Clipstral</a> <span class="est">(presse)</span></p>
+</article>
+<article class="b2-model" id="2026-12-07-gemini-4-live">
+  <div class="b2-model-head">
+    <h3><span class="b2-actor a-google"><i></i></span>Gemini 4 Live</h3>
+    <span class="replaces">nouvelle gamme · sorti le 2 déc. 2026</span>
+  </div>
+  <p class="plain">Le modèle vocal de Google pour converser en temps réel. Selon Google, il répond trois fois plus vite et réussit mieux les tâches à la voix que Gemini 3.8 Live. Aucun prix publié.</p>
+  <ul class="b2-facts"><li><span class="k">Prix (lecture / écriture)</span><span class="v">non publié</span></li><li><span class="k">Mémoire de travail</span><span class="v">non communiqué</span></li><li><span class="k">Disponibilité</span><span class="v"><span class="term" tabindex="0" data-def="Fonction encore en test : elle peut changer ou disparaître. À éviter pour un usage critique.">Préversion</span></span></li><li><span class="k">Chez Lynxter</span><span class="v"><span class="charte ch-non" title="Hors du cadre officiel de la charte : données publiques uniquement">Hors cadre</span></span></li></ul>
+  <div class="viz" id="m2"><ul class="cmp-vs" style="margin-top:10px"><li><span>Tau Voice v2</span><span><b>79,6</b> %</span></li></ul><details class="viz-data"><summary>Voir les données</summary>
+<div class="cmp-table-wrap"><table class="cmp-table" style="min-width:0"><caption class="viz-note" style="caption-side:bottom;text-align:left;padding:8px 12px">Scores publiés par l'éditeur.</caption>
+<thead><tr><th>Test</th><th class="n">—</th><th class="n">Gemini 4 Live</th><th class="n">Écart</th></tr></thead>
+<tbody><tr><td>Tau Voice v2</td><td class="n">—</td><td class="n">79,6</td><td class="n">—</td></tr></tbody></table></div></details></div>
+  <div class="b2-forus"><span class="verdict v-rien">Rien à faire</span><p>Hors du cadre de notre charte.</p></div>
+  <details><summary>Les chiffres</summary><ul><li>Tau Voice v2 : 79,6 %, contre 65,1 % pour Gemini 3.8 Live, selon Google</li><li>Traduction : démarrage en moins de 2 secondes, contre plus de 3 pour Gemini 3.5 Live Translate</li><li>Plus de 2 000 voix, plus de 70 langues ; <span class="term" tabindex="0" data-def="Marque invisible glissée dans un texte ou une image produits par une IA, qu'un outil de détection peut ensuite repérer.">filigrane</span> SynthID sur le son produit</li><li>Aucun prix ni identifiant de modèle dans l'annonce</li></ul></details>
+  <p class="b2-src">Sources : <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">blog.google — Introducing Gemini 4 Live and Gemini 4 Live Translate</a></p>
+</article>
+    </div>
+  </section>
+
+  <section class="b2-section" id="annonces">
+    <h2 class="b2-h2">Les annonces</h2>
+
+<div class="b2-theme"><h3>Outils et assistants</h3>
+<article class="b2-item" id="2026-12-07-claude-design-integre-claude">
+  <div class="b2-item-top"><span class="b2-actor a-anthropic"><i></i>Anthropic</span><span>1 déc. 2026</span><span class="b2-imp i-lynxter">Important pour nous</span></div>
+  <h4>Claude Design passe dans Claude : l'ancien site ferme le 14 décembre</h4>
+  <p>Claude Design, l'outil de maquettes et de visuels d'Anthropic, est désormais intégré à Claude. Le site séparé fermera le 14 décembre. Anthropic demande de déplacer ou de télécharger ses projets avant cette date.</p>
+  <div class="b2-forus"><span class="verdict v-faire">À faire</span><p>Si quelqu'un a des projets sur l'ancien site de Claude Design, les déplacer ou les télécharger avant le 14 décembre.</p></div><details><summary>Les chiffres</summary><ul><li>Annonce du 1er décembre 2026 dans le journal des nouveautés de Claude</li><li>Site concerné : <code>claude.ai/design</code>, fermé le 14 décembre 2026</li></ul></details>
+  <p class="b2-src">Sources : <a href="https://claude.com/changelog/claude-design-has-moved-into-claude" target="_blank" rel="noopener">claude.com — Claude Design has moved into Claude</a></p>
+</article>
+<article class="b2-item" id="2026-12-07-claude-code-2-1-333-337">
+  <div class="b2-item-top"><span class="b2-actor a-anthropic"><i></i>Anthropic</span><span>4 déc. 2026</span></div>
+  <h4>Claude Code 2.1.333 à 2.1.337 : du confort et des corrections, aucune faille annoncée</h4>
+  <p>Cinq versions de Claude Code sortent du 30 novembre au 4 décembre. Elles corrigent surtout des blocages et rendent les tâches planifiées dans le cloud plus fiables. Aucune faille de sécurité n'est annoncée.</p>
+  <div class="b2-forus"><span class="verdict v-rien">Rien à faire</span><p>La mise à jour habituelle suffit.</p></div><details><summary>Les chiffres</summary><ul><li>2.1.334 (1er déc.) : une tâche planifiée ne saute plus un passage quand son jeton GitHub expire juste avant ; l'historique dit pourquoi un passage a échoué</li><li>2.1.334 : le résumé automatique de la conversation se déclenche vers 400 000 tokens sur la plupart des modèles à 1 million (déploiement progressif) ; réglage dans <code>/autocompact</code></li><li>2.1.335 (2 déc.) : les autorisations de pilotage de l'ordinateur expirent après 2 heures sans usage, et dans tous les cas 24 heures après l'accord</li><li>2.1.336 (3 déc.) : les tâches créées avec <code>/schedule</code> ne se décalent plus d'une heure au changement d'heure</li><li>2.1.337 (4 déc.) : installation d'un <span class="term" tabindex="0" data-def="Extension qui ajoute des compétences ou change le comportement d'un outil.">plugin</span> depuis son adresse git avec <code>/plugin install</code></li><li>Dates de sortie lues sur le registre npm ; contenu lu dans le CHANGELOG du dépôt anthropics/claude-code</li></ul></details>
+  <p class="b2-src">Sources : <a href="https://code.claude.com/docs/en/changelog#2-1-333" target="_blank" rel="noopener">code.claude.com — changelog 2.1.333</a> · <a href="https://code.claude.com/docs/en/changelog#2-1-337" target="_blank" rel="noopener">code.claude.com — changelog 2.1.337</a></p>
+</article>
+</div>
+
+
+<div class="b2-theme"><h3>Le reste</h3>
+<article class="b2-item" id="2026-12-07-chiffrement-anthropic-openai">
+  <div class="b2-item-top"><span class="b2-actor a-anthropic"><i></i>Anthropic</span><span>5 déc. 2026</span></div>
+  <h4>Anthropic et OpenAI trouvent avec leurs IA des faiblesses dans le chiffrement d'internet</h4>
+  <p>En testant des modèles non publiés, Anthropic et OpenAI ont chacun trouvé des faiblesses dans une partie du chiffrement utilisé sur internet. Selon eux, ce n'est pas une menace immédiate, et les normes post-quantiques du <span class="term" tabindex="0" data-def="Institut américain des normes. Il publie notamment les méthodes de chiffrement recommandées, dont les nouvelles normes post-quantiques.">NIST</span> ne sont pas touchées. Ils avancent au premier semestre 2027 la bascule de leurs propres systèmes et gardent leurs méthodes secrètes.</p>
+  <div class="b2-forus"><span class="verdict v-rien">Rien à faire</span><p>Aucune action liée à nos outils d'IA. Le passage au chiffrement post-quantique concerne l'informatique en général.</p></div><details><summary>Les chiffres</summary><ul><li>2 décembre : Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI et Oracle soutiennent l'appel du gouvernement américain à passer « dès que possible » aux algorithmes post-quantiques du NIST</li><li>5 décembre : déclaration commune Anthropic et OpenAI ; migration de leurs systèmes avancée « de plusieurs années » au premier semestre 2027, plus tôt pour les systèmes critiques</li><li>Accès aux résultats restreint, méthodes non publiées, protections renforcées sur leurs modèles les plus puissants</li><li>Les faiblesses ont été signalées au gouvernement américain ; la déclaration les dit sans lien avec les travaux d'Anthropic sur les chiffrements à base de réseaux publiés fin novembre (ML-KEM, ML-DSA, selon Al Jazeera)</li></ul></details>
+  <p class="b2-src">Sources : <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">anthropic.com — Joint statement on recent advances in cryptography</a> · <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" target="_blank" rel="noopener">openai.com — Joint statement on post-quantum cryptography (2 déc.)</a> · <a href="https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/" target="_blank" rel="noopener">fortune.com — Anthropic and OpenAI speed up plans to 2027</a> <span class="est">(presse)</span></p>
+</article>
+<article class="b2-item" id="2026-12-07-mistral-crash-dynamics">
+  <div class="b2-item-top"><span class="b2-actor a-other"><i></i>Mistral</span><span>3 déc. 2026</span></div>
+  <h4>Mistral Crash Dynamics : une IA prédit en quelques secondes la déformation d'une voiture au choc</h4>
+  <p>Mistral présente un modèle de physique qui prédit la déformation d'un véhicule lors d'un choc frontal. Il a appris sur plus de 40 000 simulations de huit véhicules. Selon Mistral, il fait mieux que des modèles spécialisés par véhicule, et ses poids seront publiés en janvier 2027.</p>
+  <div class="b2-forus"><span class="verdict v-rien">Rien à faire</span><p>Culture industrielle : l'IA de simulation progresse, mais rien ne touche nos machines pour l'instant.</p></div><details><summary>Les chiffres</summary><ul><li>Trois tailles : 29 millions, 358 millions et 1,5 milliard de paramètres</li><li>À 1,5 milliard : 2,7 % plus précis que les modèles spécialisés sur le déplacement, 4,8 % sur la déformation plastique, à égalité sur la contrainte</li><li>Nouveau véhicule (un camion) : 44 simulations suffisent, contre 108 pour le meilleur modèle appris sur un seul véhicule</li><li>Préversion réservée à quelques clients (Stellantis l'évalue) ; poids ouverts sur Hugging Face en janvier 2027</li><li>Adaptation sur un maillage de 30 millions de points avec une carte NVIDIA H200</li></ul></details>
+  <p class="b2-src">Sources : <a href="https://mistral.ai/news/mistral-crash-dynamics/" target="_blank" rel="noopener">mistral.ai — Introducing Mistral Crash Dynamics</a></p>
+</article>
+</div>
+  </section>
+<section class="b2-section" id="en-bref">
+  <h2 class="b2-h2">En bref</h2>
+  <ul class="b2-brief-list"><li id="2026-12-07-claude-sonnet-4-5-retire"><span class="b2-actor a-anthropic"><i></i>Anthropic</span> — <strong>Claude Sonnet 4.5 est <span class="term" tabindex="0" data-def="Un modèle déprécié marche encore mais sa date de fin est annoncée. Après le retrait, les appels échouent.">retiré</span> de l'<span class="term" tabindex="0" data-def="Accès direct au modèle depuis un logiciel ou un script, facturé à l'usage (au token).">API</span></strong> Depuis le 30 novembre, Claude Sonnet 4.5 renvoie une erreur sur l'API. Le <span class="term" tabindex="0" data-def="Option payante où le modèle écrit sa réponse plus vite, contre un prix par token plus élevé.">mode rapide</span> disparaît aussi d'Opus 4.8 ; Anthropic conseille Sonnet 5.5 et Opus 5.5. <span class="b2-src" style="display:inline"><a href="https://platform.claude.com/docs/en/release-notes/overview#november-30-2026" target="_blank" rel="noopener">platform.claude.com — release notes 30 nov.</a></span></li><li id="2026-12-07-claude-team-enterprise-admin"><span class="b2-actor a-anthropic"><i></i>Anthropic</span> — <strong>Claude Team et Enterprise : projets partagés en test, accès mobile contrôlé</strong> Les projets partagés de Claude passent en test sur Team et Enterprise. Les administrateurs peuvent aussi limiter l'accès depuis l'appli mobile. <span class="b2-src" style="display:inline"><a href="https://claude.com/changelog/control-claude-mobile-access" target="_blank" rel="noopener">claude.com — Control mobile app access</a></span></li><li id="2026-12-07-claude-managed-agents-bedrock"><span class="b2-actor a-anthropic"><i></i>Anthropic</span> — <strong><span class="term" tabindex="0" data-def="Service d'Anthropic qui fait tourner des agents Claude sur ses propres serveurs, pour les entreprises qui en construisent.">Claude Managed Agents</span> arrive sur Amazon Bedrock</strong> Les <span class="term" tabindex="0" data-def="IA qui enchaîne seule plusieurs actions (chercher, lire, écrire, exécuter) pour atteindre un objectif.">agents</span> gérés de Claude sont en test sur Amazon Bedrock, facturés par Amazon. Anthropic propose aussi Claude dans le centre de données du client, sur une infrastructure construite par Amazon. <span class="b2-src" style="display:inline"><a href="https://platform.claude.com/docs/en/release-notes/overview#december-1-2026" target="_blank" rel="noopener">platform.claude.com — release notes 1er déc.</a></span></li><li id="2026-12-07-mistral-vibe-slides"><span class="b2-actor a-other"><i></i>Mistral</span> — <strong>Vibe Slides : l'assistant de Mistral crée des présentations PowerPoint</strong> Dans Vibe Work, Mistral génère et modifie des présentations PowerPoint à partir d'une demande ou d'un modèle. C'est en test public sur tous les forfaits payants. <span class="b2-src" style="display:inline"><a href="https://docs.mistral.ai/resources/release-notes/vibe-slides-public-preview" target="_blank" rel="noopener">docs.mistral.ai — Vibe Slides (public preview)</a></span></li><li id="2026-12-07-mistral-marquage-contenus"><span class="b2-actor a-other"><i></i>Mistral</span> — <strong>Mistral marque les contenus produits par son IA</strong> Mistral ajoute un filigrane et une signature aux contenus de son IA, avec un outil de vérification public. C'est actif d'office dans Vibe, désactivé par défaut dans l'API. <span class="b2-src" style="display:inline"><a href="https://mistral.ai/news/content-authenticity/" target="_blank" rel="noopener">mistral.ai — Content authenticity and detection tools</a></span></li></ul>
+</section>
+  <p class="b2-quiet" style="margin-top:28px">Rien de notable cette semaine chez : OpenAI (aucun nouveau modèle ; annonces commerciales et fonctions de ChatGPT seulement), Meta (aucune annonce trouvée dans la fenêtre), DeepSeek, xAI, <span class="term" tabindex="0" data-def="Éditeur de code avec IA intégrée, concurrent de Claude Code.">Cursor</span>, Perplexity.</p>
+
+  <section class="b2-section" id="mots" data-noterm>
+    <h2 class="b2-h2">Les mots du brief</h2>
+    <p class="b2-sub">Survolez ou touchez un mot souligné en pointillés pour sa définition. <a href="../lexique/">Lexique complet →</a></p>
+    <dl class="b2-lexique"><div><dt>Modèle ouvert (open weights)</dt><dd>Modèle téléchargeable : on peut le faire tourner sur ses propres serveurs, sans envoyer de données à l'éditeur.</dd></div><div><dt>Infrastructure locale</dt><dd>Serveurs Lynxter (prévus) où faire tourner des modèles ouverts : la seule voie prévue pour les données sensibles.</dd></div><div><dt>Chiffrement post-quantique</dt><dd>Méthodes de chiffrement conçues pour résister aux futurs ordinateurs quantiques, qui pourraient casser les protections actuelles d’internet.</dd></div><div><dt>Claude Code</dt><dd>Assistant d'Anthropic qui travaille dans un terminal ou un éditeur : code, fichiers, automatisations.</dd></div><div><dt>A3B (dans un nom de modèle)</dt><dd>Indique que seuls 3 milliards de paramètres travaillent à chaque mot, même si le modèle en compte beaucoup plus au total.</dd></div><div><dt>Paramètres (taille d'un modèle)</dt><dd>Taille d'un modèle, en milliards (« 30B »). Plus il y en a, plus il faut de matériel pour le faire tourner.</dd></div><div><dt>Routine</dt><dd>Tâche Claude planifiée qui tourne seule dans le cloud, sans PC allumé (ce brief en est une).</dd></div><div><dt>Token</dt><dd>Morceau de mot (environ ¾ d'un mot). C'est l'unité que les IA lisent, écrivent et facturent.</dd></div><div><dt>Fenêtre de contexte</dt><dd>Quantité de texte que le modèle garde en tête d'un coup. 1 million de tokens ≈ 1 500 pages.</dd></div><div><dt>Mixture of Experts (MoE)</dt><dd>Architecture où seule une partie du modèle travaille à chaque mot : plus rapide et moins cher à faire tourner.</dd></div><div><dt>Charte IA Lynxter</dt><dd>Nos règles internes d'usage de l'IA : quelles données, dans quels outils.</dd></div><div><dt>Préversion (preview, bêta)</dt><dd>Fonction encore en test : elle peut changer ou disparaître. À éviter pour un usage critique.</dd></div><div><dt>Filigrane (watermark)</dt><dd>Marque invisible glissée dans un texte ou une image produits par une IA, qu'un outil de détection peut ensuite repérer.</dd></div><div><dt>Plugin / mod</dt><dd>Extension qui ajoute des compétences ou change le comportement d'un outil.</dd></div><div><dt>NIST</dt><dd>Institut américain des normes. Il publie notamment les méthodes de chiffrement recommandées, dont les nouvelles normes post-quantiques.</dd></div><div><dt>Dépréciation / retrait</dt><dd>Un modèle déprécié marche encore mais sa date de fin est annoncée. Après le retrait, les appels échouent.</dd></div><div><dt>API</dt><dd>Accès direct au modèle depuis un logiciel ou un script, facturé à l'usage (au token).</dd></div><div><dt>Mode rapide</dt><dd>Option payante où le modèle écrit sa réponse plus vite, contre un prix par token plus élevé.</dd></div><div><dt>Claude Managed Agents</dt><dd>Service d'Anthropic qui fait tourner des agents Claude sur ses propres serveurs, pour les entreprises qui en construisent.</dd></div><div><dt>Agent</dt><dd>IA qui enchaîne seule plusieurs actions (chercher, lire, écrire, exécuter) pour atteindre un objectif.</dd></div><div><dt>Cursor</dt><dd>Éditeur de code avec IA intégrée, concurrent de Claude Code.</dd></div></dl>
+  </section>
+
+  <section class="sources-footer" style="margin-top:48px">
+    <strong>Sources consultées</strong>
+    <a href="https://claude.com/changelog/claude-design-has-moved-into-claude">claude.com/changelog</a> · <a href="https://code.claude.com/docs/en/changelog#2-1-337">code.claude.com/changelog</a> · <a href="https://platform.claude.com/docs/en/release-notes/overview#november-30-2026">platform.claude.com — release notes</a> · <a href="https://www.anthropic.com/news/joint-statement-cryptography">anthropic.com — déclaration commune sur le chiffrement</a> · <a href="https://mistral.ai/news/mistral-multimodal-embed/">mistral.ai/news</a> · <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">huggingface.co — Qwen4-35B-A3B</a>
+  </section>
+
+  <nav class="brief-nav">
+    <a class="prev" href="2026-11-29.html"><span class="label">← Brief précédent</span><span class="title">Claude transforme ses artefacts en applis de bureau ; aucun nouveau modèle cette semaine</span></a>
+    <a class="next" href="./"><span class="label">Voir l'archive →</span><span class="title">Tous les briefs</span></a>
+  </nav>
+</div>
+</main>
+
+<aside class="baseline-band">
+  <div class="container">
+    <p class="smarter">Make it <em>smarter</em>.</p>
+    <p class="signature">Brief du 2026-12-07 · format 2</p>
+  </div>
+</aside>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <h4>Veille IA</h4>
+      <ul>
+        <li><a href="../">Accueil</a></li>
+        <li><a href="../briefs/">Tous les briefs</a></li>
+        <li><a href="../acteurs/">Acteurs</a></li>
+        <li><a href="../modeles/">Comparateur de modèles</a></li>
+        <li><a href="../lexique/">Lexique</a></li>
+        <li><a href="../methodo/">Méthodologie</a></li>
+        <li><a href="../acteurs/">Acteurs suivis</a></li>
+        <li><a href="../futur/">Prospective (mai 2026)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Sources primaires</h4>
+      <ul>
+        <li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">anthropic.com</a></li>
+        <li><a href="https://openai.com/news/" target="_blank" rel="noopener">openai.com</a></li>
+        <li><a href="https://blog.google/technology/ai/" target="_blank" rel="noopener">blog.google</a></li>
+        <li><a href="https://ai.meta.com/blog/" target="_blank" rel="noopener">ai.meta.com</a></li>
+        <li><a href="https://mistral.ai/news/" target="_blank" rel="noopener">mistral.ai</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Code</h4>
+      <ul>
+        <li><a href="https://github.com/leomarty1/veille-IA" target="_blank" rel="noopener">Source GitHub</a></li>
+        <li><a href="https://github.com/leomarty1/veille-IA/commits/main" target="_blank" rel="noopener">Historique commits</a></li>
+        <li><a href="https://claude.ai/code/routines" target="_blank" rel="noopener">Routine Claude Code</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container">
+    <div class="legal">
+      <span>Léo Marty · Lynxter · 2026</span>
+      <span>Généré par routine Claude Code</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js" defer></script>
+<script src="../assets/v2.js" defer></script>
+</body>
+</html>

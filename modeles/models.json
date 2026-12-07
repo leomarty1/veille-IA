@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-29",
+  "updated": "2026-12-07",
   "note": "Chaque chiffre porte sa source. official:true = publié par l'éditeur du modèle (ou par un autre éditeur reprenant un chiffre officiel) ; official:false = estimation tierce. Prix : tarif API standard en $ par million de tokens."
  },
  "families": {
@@ -243,6 +243,16 @@
    "name": "Muse Ember",
    "actor": "Meta",
    "tier": "eco"
+  },
+  "gemini-live": {
+   "name": "Gemini Live (voix)",
+   "actor": "Google",
+   "tier": "special"
+  },
+  "mistral-embed": {
+   "name": "Mistral Embed",
+   "actor": "Mistral",
+   "tier": "ouvert"
   }
  },
  "benchmarks": {
@@ -488,6 +498,21 @@
    "unit": "%",
    "what": "Nouvelle version du test de code de Cognition : des tâches de programmation longues et difficiles, menées seul par le modèle.",
    "short": "FrontierCode 2.0"
+  },
+  "tau-voice-v2": {
+   "name": "Tau Voice v2",
+   "unit": "%",
+   "what": "Tâches de service client menées à la voix, de la demande à la solution."
+  },
+  "mm-image-retrieval": {
+   "name": "Recherche d’images (moyenne Mistral)",
+   "unit": "R@1",
+   "what": "Moyenne de tests où l’on cherche une image à partir d’un texte : part des cas où la bonne image arrive en premier."
+  },
+  "mm-video-retrieval": {
+   "name": "Recherche de vidéos (moyenne Mistral)",
+   "unit": "R@1",
+   "what": "Même principe que la recherche d’images, appliqué à des vidéos courtes."
   }
  },
  "models": [
@@ -1681,7 +1706,7 @@
    "family": "claude-sonnet",
    "replaces": "claude-sonnet-4",
    "date": "2025-09-29",
-   "status": "ga",
+   "status": "retired",
    "price_in": 3,
    "price_out": 15,
    "context_k": 200,
@@ -1742,10 +1767,12 @@
     "https://www.anthropic.com/news/claude-opus-4-5",
     "https://www.anthropic.com/news/claude-opus-4-6",
     "https://platform.claude.com/docs/en/models/sonnet-4-5/overview",
-    "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026"
    ],
    "confidence": "verified",
-   "notes": "Contexte 200K (1M en bêta). Déprécié le 2026-09-30, retrait prévu le 2026-11-30."
+   "notes": "Contexte 200K (1M en bêta). Déprécié le 2026-09-30, retrait prévu le 2026-11-30. Retiré de l’API Claude le 30 nov. 2026 (les requêtes renvoient une erreur) ; Anthropic conseille Sonnet 5.5.",
+   "retire_date": "2026-11-30"
   },
   {
    "id": "claude-haiku-4-5",
@@ -5796,6 +5823,146 @@
    "confidence": "uncertain",
    "en_clair": "Le modèle intermédiaire de Gemini 4, entre Carbon et Hydrogen. Il remplace Argon dans l’appli Gemini.",
    "notes": "Sorti le 18 nov. 2026 : API Gemini payante, AI Studio, Antigravity, appli Gemini (AI Pro et Ultra). Page officielle non lisible depuis la session (egress) : prix et disponibilité recoupés dans plusieurs articles. Aucun test commun publié avec Argon. « replaces » = Argon, qu’il remplace dans l’appli Gemini."
+  },
+  {
+   "id": "gemini-4-live",
+   "name": "Gemini 4 Live",
+   "actor": "Google",
+   "family": "gemini-live",
+   "replaces": null,
+   "date": "2026-12-02",
+   "status": "preview",
+   "price_in": null,
+   "price_out": null,
+   "context_k": null,
+   "output_k": null,
+   "open_weights": false,
+   "scores": {
+    "tau-voice-v2": {
+     "value": 79.6,
+     "official": true,
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "note": "Gemini 3.8 Live : 65,1 % dans la même annonce (modèle absent de la base)"
+    }
+   },
+   "claims": [
+    {
+     "text": "selon Google, premier son en 0,39 seconde, contre plus d’une seconde pour la génération précédente",
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "text": "plus de 2 000 voix et plus de 70 langues ; le son produit porte un filigrane SynthID",
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    }
+   ],
+   "en_clair": "Le modèle vocal de Google pour converser en temps réel. Il répond plus vite et réussit mieux les tâches à la voix que Gemini 3.8 Live.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://deepmind.google/models/model-cards/gemini-4-audio"
+   ],
+   "confidence": "verified",
+   "notes": "Annoncé le 2 déc. 2026. Appli Gemini, Search Live, lunettes connectées ; en préversion pour les développeurs (AI Studio, Live API, Antigravity). Prix et identifiant non publiés dans l’annonce. Gemini 3.8 Live (prédécesseur) absent de la base."
+  },
+  {
+   "id": "gemini-4-live-translate",
+   "name": "Gemini 4 Live Translate",
+   "actor": "Google",
+   "family": "gemini-live",
+   "replaces": null,
+   "date": "2026-12-02",
+   "status": "preview",
+   "price_in": null,
+   "price_out": null,
+   "context_k": null,
+   "output_k": null,
+   "open_weights": false,
+   "scores": {},
+   "claims": [
+    {
+     "text": "selon Google, la traduction démarre en moins de deux secondes, contre plus de trois pour Gemini 3.5 Live Translate",
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    }
+   ],
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   ],
+   "confidence": "verified",
+   "notes": "Traduction orale en direct : Google Traduction, Google Meet (abonnés éligibles), lunettes connectées ; Live API et AI Studio pour les développeurs. Aucun prix publié."
+  },
+  {
+   "id": "mistral-multimodal-embed",
+   "name": "Mistral Multimodal Embed (Clipstral)",
+   "actor": "Mistral",
+   "family": "mistral-embed",
+   "replaces": null,
+   "date": "2026-11-30",
+   "status": "ga",
+   "price_in": null,
+   "price_out": null,
+   "context_k": null,
+   "output_k": null,
+   "open_weights": true,
+   "scores": {
+    "mm-image-retrieval": {
+     "value": 80.2,
+     "official": true,
+     "source": "https://mistral.ai/news/mistral-multimodal-embed/",
+     "note": "Qwen3-VL-Embedding-2B : 77,5 dans la même annonce (modèle absent de la base)"
+    },
+    "mm-video-retrieval": {
+     "value": 64,
+     "official": true,
+     "source": "https://mistral.ai/news/mistral-multimodal-embed/",
+     "note": "Qwen3-VL-Embedding-2B : 61,9 dans la même annonce"
+    }
+   },
+   "claims": [
+    {
+     "text": "selon Mistral, recherche d’images : 80,2 contre 77,5 pour Qwen3-VL-Embedding-2B (R@1 moyen) ; recherche de vidéos : 64,0 contre 61,9",
+     "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+     "text": "tourne sur une seule carte graphique NVIDIA H100 ou H200",
+     "source": "https://mistral.ai/news/mistral-multimodal-embed/"
+    }
+   ],
+   "en_clair": "Petit modèle ouvert qui sert à retrouver des images, des vidéos courtes ou des textes à partir d’une question. Il ne rédige pas de réponse.",
+   "sources": [
+    "https://mistral.ai/news/mistral-multimodal-embed/",
+    "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
+    "https://www.datacamp.com/blog/mistral-clipstral"
+   ],
+   "confidence": "verified",
+   "notes": "Modèle d’embedding (pas un modèle de conversation) : 1,2 milliard de paramètres, licence Apache 2.0, poids sur Hugging Face. Vidéos d’environ une minute au plus, pas de lecture de documents (selon DataCamp). Pas de prix par token comparable."
+  },
+  {
+   "id": "qwen4-35b-a3b",
+   "name": "Qwen4-35B-A3B",
+   "actor": "Alibaba",
+   "family": "qwen",
+   "replaces": null,
+   "date": "2026-12-04",
+   "status": "ga",
+   "price_in": null,
+   "price_out": null,
+   "context_k": 1000,
+   "output_k": null,
+   "open_weights": true,
+   "scores": {},
+   "claims": [
+    {
+     "text": "35 milliards de paramètres dont 3 milliards actifs à chaque mot, plus 20 milliards pour un lexique de groupes de mots ; lit textes et images",
+     "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+   ],
+   "en_clair": "Premier modèle ouvert de la génération Qwen 4. Il est assez léger à faire tourner, car seule une petite partie du modèle travaille à chaque mot.",
+   "sources": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+    "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/"
+   ],
+   "confidence": "uncertain",
+   "notes": "Licence Apache 2.0, mémoire de travail d’environ 1 million de tokens. Date : décembre 2026 selon la fiche officielle ; 4 déc. d’après la presse. Le tableau de scores officiel est une image non lue : aucun score repris. Qwen3.6-35B-A3B (prédécesseur) absent de la base."
   }
  ]
 }

@@ -1,6 +1,117 @@
 {
   "briefs": [
     {
+      "date": "2026-12-07",
+      "filename": "2026-12-07.html",
+      "items_count": 12,
+      "by_tag": {
+        "lynxter": 1,
+        "useful": 6,
+        "info": 5
+      },
+      "by_actor": {
+        "Anthropic": 6,
+        "Alibaba": 1,
+        "Mistral": 4,
+        "Google": 1,
+        "OpenAI": 0,
+        "Meta": 0
+      },
+      "mode": "hebdomadaire",
+      "title": "Claude Design ferme son ancien site le 14 décembre ; deux modèles ouverts à suivre",
+      "highlights": [
+        "Claude Design passe dans Claude : l'ancien site ferme le 14 décembre",
+        "Anthropic et OpenAI alertent sur des faiblesses du chiffrement",
+        "Qwen4-35B-A3B et Clipstral : deux modèles ouverts pour l'infrastructure locale"
+      ],
+      "items": [
+        {
+          "slug": "2026-12-07-claude-design-integre-claude",
+          "title": "Claude Design passe dans Claude : l'ancien site ferme le 14 décembre",
+          "primary_url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+          "tag": "lynxter",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-07-chiffrement-anthropic-openai",
+          "title": "Anthropic et OpenAI trouvent avec leurs IA des faiblesses dans le chiffrement d'internet",
+          "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "tag": "useful",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-07-claude-code-2-1-333-337",
+          "title": "Claude Code 2.1.333 à 2.1.337 : du confort et des corrections, aucune faille annoncée",
+          "primary_url": "https://code.claude.com/docs/en/changelog#2-1-333",
+          "tag": "useful",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-07-qwen4-35b-a3b",
+          "title": "Qwen4-35B-A3B : un modèle ouvert léger, qui ne fait travailler que 3 milliards de paramètres",
+          "primary_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "tag": "useful",
+          "actor": "Alibaba"
+        },
+        {
+          "slug": "2026-12-07-mistral-clipstral",
+          "title": "Clipstral : un petit modèle ouvert de Mistral pour chercher dans les images et les vidéos",
+          "primary_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "tag": "useful",
+          "actor": "Mistral"
+        },
+        {
+          "slug": "2026-12-07-mistral-crash-dynamics",
+          "title": "Mistral Crash Dynamics : une IA prédit en quelques secondes la déformation d'une voiture au choc",
+          "primary_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "tag": "useful",
+          "actor": "Mistral"
+        },
+        {
+          "slug": "2026-12-07-gemini-4-live",
+          "title": "Gemini 4 Live : la voix de Google répond trois fois plus vite",
+          "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "tag": "useful",
+          "actor": "Google DeepMind"
+        },
+        {
+          "slug": "2026-12-07-claude-sonnet-4-5-retire",
+          "title": "Claude Sonnet 4.5 est retiré de l'API",
+          "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-07-claude-team-enterprise-admin",
+          "title": "Claude Team et Enterprise : projets partagés en test, accès mobile contrôlé",
+          "primary_url": "https://claude.com/changelog/control-claude-mobile-access",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-07-claude-managed-agents-bedrock",
+          "title": "Claude Managed Agents arrive sur Amazon Bedrock",
+          "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-1-2026",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-07-mistral-vibe-slides",
+          "title": "Vibe Slides : l'assistant de Mistral crée des présentations PowerPoint",
+          "primary_url": "https://docs.mistral.ai/resources/release-notes/vibe-slides-public-preview",
+          "tag": "info",
+          "actor": "Mistral"
+        },
+        {
+          "slug": "2026-12-07-mistral-marquage-contenus",
+          "title": "Mistral marque les contenus produits par son IA",
+          "primary_url": "https://mistral.ai/news/content-authenticity/",
+          "tag": "info",
+          "actor": "Mistral"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "filename": "2026-11-29.html",
       "items_count": 7,

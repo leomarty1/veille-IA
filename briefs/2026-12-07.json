@@ -1,0 +1,430 @@
+{
+ "schema": 2,
+ "date": "2026-12-07",
+ "period": "29 novembre → 7 décembre 2026",
+ "title": "Claude Design ferme son ancien site le 14 décembre ; deux modèles ouverts à suivre",
+ "description": "Veille IA du 29 novembre au 7 décembre 2026 : Claude Design intégré à Claude, Claude Code 2.1.333 à 2.1.337, alerte d'Anthropic et OpenAI sur le chiffrement, Qwen4-35B-A3B et Clipstral en modèles ouverts, Gemini 4 Live. Ce que ça change pour Lynxter.",
+ "lead": "Semaine sans nouveau grand modèle chez Anthropic et OpenAI. Les deux éditeurs alertent sur des faiblesses du chiffrement trouvées par leurs IA. Pour nous, une action simple : récupérer d'éventuels projets Claude Design avant le 14 décembre. Deux modèles ouverts sont à garder en tête pour l'infrastructure locale.",
+ "actors_scanned": 10,
+ "en_30s": [
+  "<strong>Anthropic</strong> et <strong>OpenAI</strong> ont trouvé, avec des modèles non publiés, des faiblesses dans une partie du chiffrement d'internet. Pas de menace immédiate selon eux, mais ils avancent leur passage au chiffrement post-quantique au premier semestre 2027.",
+  "<strong>Claude Design</strong> est maintenant intégré à Claude : son ancien site ferme le 14 décembre. Claude Code passe de 2.1.333 à 2.1.337, sans faille de sécurité annoncée.",
+  "Côté modèles ouverts, <strong>Alibaba</strong> publie Qwen4-35B-A3B et <strong>Mistral</strong> publie Clipstral, pour chercher dans des images et des vidéos. <strong>Google</strong> lance Gemini 4 Live, sa voix en temps réel."
+ ],
+ "highlights": [
+  "Claude Design passe dans Claude : l'ancien site ferme le 14 décembre",
+  "Anthropic et OpenAI alertent sur des faiblesses du chiffrement",
+  "Qwen4-35B-A3B et Clipstral : deux modèles ouverts pour l'infrastructure locale"
+ ],
+ "pour_lynxter": [
+  {
+   "verdict": "a-faire",
+   "titre": "Récupérer d'éventuels projets Claude Design avant le 14 décembre",
+   "pourquoi": "Claude Design est désormais intégré à Claude. Son ancien site séparé ferme le 14 décembre. Si l'un de nous y a des projets, il faut les déplacer ou les télécharger avant cette date. Sinon, il n'y a rien à faire.",
+   "qui": "Utilisateurs de Claude Design, s'il y en a",
+   "charte": "ok",
+   "items": [
+    "2026-12-07-claude-design-integre-claude"
+   ]
+  },
+  {
+   "verdict": "a-surveiller",
+   "titre": "Deux modèles ouverts à garder en tête pour l'infrastructure locale",
+   "pourquoi": "Qwen4-35B-A3B, sous licence libre, ne fait travailler que 3 milliards de paramètres à chaque mot : il vise des machines modestes. Clipstral, de Mistral, retrouve des images ou des vidéos à partir d'une question et tient sur une seule carte graphique. Aucune action maintenant.",
+   "qui": "Direction, développement",
+   "charte": "local",
+   "items": [
+    "2026-12-07-qwen4-35b-a3b",
+    "2026-12-07-mistral-clipstral"
+   ]
+  },
+  {
+   "verdict": "rien",
+   "titre": "Claude Code, retrait de Sonnet 4.5, alerte sur le chiffrement : rien à changer",
+   "pourquoi": "Les versions 2.1.333 à 2.1.337 de Claude Code n'annoncent aucune faille corrigée : la mise à jour habituelle suffit. Nos routines tournent sur Opus 5.5, pas sur Sonnet 4.5. L'alerte sur le chiffrement ne demande aucune action liée à nos outils d'IA.",
+   "qui": "—",
+   "charte": null,
+   "items": [
+    "2026-12-07-claude-code-2-1-333-337",
+    "2026-12-07-claude-sonnet-4-5-retire",
+    "2026-12-07-chiffrement-anthropic-openai"
+   ]
+  }
+ ],
+ "modeles": [
+  {
+   "id": "qwen4-35b-a3b",
+   "item": "2026-12-07-qwen4-35b-a3b",
+   "en_clair": "Premier modèle ouvert de la génération Qwen 4. Il a 35 milliards de paramètres, mais seuls 3 milliards travaillent à chaque mot : il demande donc moins de calcul. Il lit textes et images. Aucun score officiel lisible pour le comparer.",
+   "verdict": "a-surveiller",
+   "pour_nous": "Candidat pour la future infrastructure locale, mémoire nécessaire à vérifier."
+  },
+  {
+   "id": "mistral-multimodal-embed",
+   "item": "2026-12-07-mistral-clipstral",
+   "en_clair": "Petit modèle ouvert de Mistral qui ne rédige pas : il sert à retrouver des images, des vidéos courtes ou des textes à partir d'une question. Selon Mistral, il fait mieux que des modèles ouverts plus gros sur la recherche d'images et de vidéos.",
+   "verdict": "a-surveiller",
+   "pour_nous": "Brique possible pour l'infrastructure locale ; Mistral est autorisé par notre charte."
+  },
+  {
+   "id": "gemini-4-live",
+   "item": "2026-12-07-gemini-4-live",
+   "en_clair": "Le modèle vocal de Google pour converser en temps réel. Selon Google, il répond trois fois plus vite et réussit mieux les tâches à la voix que Gemini 3.8 Live. Aucun prix publié.",
+   "verdict": "rien",
+   "pour_nous": "Hors du cadre de notre charte."
+  }
+ ],
+ "items": [
+  {
+   "slug": "2026-12-07-claude-design-integre-claude",
+   "actor": "Anthropic",
+   "tag": "lynxter",
+   "theme": "outils",
+   "date": "2026-12-01",
+   "title": "Claude Design passe dans Claude : l'ancien site ferme le 14 décembre",
+   "resume": "Claude Design, l'outil de maquettes et de visuels d'Anthropic, est désormais intégré à Claude. Le site séparé fermera le 14 décembre. Anthropic demande de déplacer ou de télécharger ses projets avant cette date.",
+   "pour_nous": {
+    "verdict": "a-faire",
+    "texte": "Si quelqu'un a des projets sur l'ancien site de Claude Design, les déplacer ou les télécharger avant le 14 décembre."
+   },
+   "chiffres": [
+    "Annonce du 1er décembre 2026 dans le journal des nouveautés de Claude",
+    "Site concerné : <code>claude.ai/design</code>, fermé le 14 décembre 2026"
+   ],
+   "sources": [
+    {
+     "label": "claude.com — Claude Design has moved into Claude",
+     "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-chiffrement-anthropic-openai",
+   "actor": "Anthropic",
+   "tag": "useful",
+   "theme": "autre",
+   "date": "2026-12-05",
+   "title": "Anthropic et OpenAI trouvent avec leurs IA des faiblesses dans le chiffrement d'internet",
+   "resume": "En testant des modèles non publiés, Anthropic et OpenAI ont chacun trouvé des faiblesses dans une partie du chiffrement utilisé sur internet. Selon eux, ce n'est pas une menace immédiate, et les normes post-quantiques du NIST ne sont pas touchées. Ils avancent au premier semestre 2027 la bascule de leurs propres systèmes et gardent leurs méthodes secrètes.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Aucune action liée à nos outils d'IA. Le passage au chiffrement post-quantique concerne l'informatique en général."
+   },
+   "chiffres": [
+    "2 décembre : Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI et Oracle soutiennent l'appel du gouvernement américain à passer « dès que possible » aux algorithmes post-quantiques du NIST",
+    "5 décembre : déclaration commune Anthropic et OpenAI ; migration de leurs systèmes avancée « de plusieurs années » au premier semestre 2027, plus tôt pour les systèmes critiques",
+    "Accès aux résultats restreint, méthodes non publiées, protections renforcées sur leurs modèles les plus puissants",
+    "Les faiblesses ont été signalées au gouvernement américain ; la déclaration les dit sans lien avec les travaux d'Anthropic sur les chiffrements à base de réseaux publiés fin novembre (ML-KEM, ML-DSA, selon Al Jazeera)"
+   ],
+   "sources": [
+    {
+     "label": "anthropic.com — Joint statement on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "primary": true
+    },
+    {
+     "label": "openai.com — Joint statement on post-quantum cryptography (2 déc.)",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+     "primary": true
+    },
+    {
+     "label": "fortune.com — Anthropic and OpenAI speed up plans to 2027",
+     "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-claude-code-2-1-333-337",
+   "actor": "Anthropic",
+   "tag": "useful",
+   "theme": "outils",
+   "date": "2026-12-04",
+   "title": "Claude Code 2.1.333 à 2.1.337 : du confort et des corrections, aucune faille annoncée",
+   "resume": "Cinq versions de Claude Code sortent du 30 novembre au 4 décembre. Elles corrigent surtout des blocages et rendent les tâches planifiées dans le cloud plus fiables. Aucune faille de sécurité n'est annoncée.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "La mise à jour habituelle suffit."
+   },
+   "chiffres": [
+    "2.1.334 (1er déc.) : une tâche planifiée ne saute plus un passage quand son jeton GitHub expire juste avant ; l'historique dit pourquoi un passage a échoué",
+    "2.1.334 : le résumé automatique de la conversation se déclenche vers 400 000 tokens sur la plupart des modèles à 1 million (déploiement progressif) ; réglage dans <code>/autocompact</code>",
+    "2.1.335 (2 déc.) : les autorisations de pilotage de l'ordinateur expirent après 2 heures sans usage, et dans tous les cas 24 heures après l'accord",
+    "2.1.336 (3 déc.) : les tâches créées avec <code>/schedule</code> ne se décalent plus d'une heure au changement d'heure",
+    "2.1.337 (4 déc.) : installation d'un plugin depuis son adresse git avec <code>/plugin install</code>",
+    "Dates de sortie lues sur le registre npm ; contenu lu dans le CHANGELOG du dépôt anthropics/claude-code"
+   ],
+   "sources": [
+    {
+     "label": "code.claude.com — changelog 2.1.333",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-333",
+     "primary": true
+    },
+    {
+     "label": "code.claude.com — changelog 2.1.337",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-337",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-qwen4-35b-a3b",
+   "actor": "Alibaba",
+   "tag": "useful",
+   "theme": "ouvert",
+   "date": "2026-12-04",
+   "title": "Qwen4-35B-A3B : un modèle ouvert léger, qui ne fait travailler que 3 milliards de paramètres",
+   "resume": "Alibaba publie le premier modèle ouvert de sa génération Qwen 4, sous licence Apache 2.0. Il compte 35 milliards de paramètres, mais seuls 3 milliards travaillent à chaque mot, ce qui réduit le calcul. Il lit textes et images, avec une mémoire de travail d'environ un million de tokens.",
+   "pour_nous": {
+    "verdict": "a-surveiller",
+    "texte": "Candidat pour la future infrastructure locale. La fiche officielle ne donne pas la mémoire nécessaire : à vérifier avant tout essai."
+   },
+   "chiffres": [
+    "35 milliards de paramètres (3 milliards actifs), plus 20 milliards pour un lexique de groupes de mots et 2 milliards pour prédire plusieurs mots à la fois : 57 milliards au total selon Hugging Face",
+    "Mémoire de travail : 1 048 576 tokens",
+    "Architecture MoE : 256 experts, dont 9 actifs à chaque mot",
+    "Outils locaux cités par la fiche : llama.cpp, Ollama, LM Studio ; versions compressées en 4 bits",
+    "Le tableau de scores officiel est publié en image : non repris ici",
+    "Date : « décembre 2026 » sur la fiche officielle ; 4 décembre selon MarkTechPost"
+   ],
+   "sources": [
+    {
+     "label": "huggingface.co — Qwen/Qwen4-35B-A3B (fiche officielle)",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "primary": true
+    },
+    {
+     "label": "marktechpost.com — Alibaba Qwen4-35B-A3B",
+     "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-mistral-clipstral",
+   "actor": "Mistral",
+   "tag": "useful",
+   "theme": "ouvert",
+   "date": "2026-11-30",
+   "title": "Clipstral : un petit modèle ouvert de Mistral pour chercher dans les images et les vidéos",
+   "resume": "Mistral publie Clipstral, un modèle ouvert de 1,2 milliard de paramètres sous licence Apache 2.0. Il ne rédige pas de texte : il retrouve des images, des vidéos courtes ou des textes qui répondent à une question. Selon Mistral, il fait mieux que des modèles ouverts plus gros et tient sur une seule carte graphique.",
+   "pour_nous": {
+    "verdict": "a-surveiller",
+    "texte": "Brique possible pour l'infrastructure locale, par exemple pour retrouver des photos ou des vidéos. Aucune action maintenant."
+   },
+   "chiffres": [
+    "Recherche d'images (R@1 moyen) : 80,2, contre 77,5 pour Qwen3-VL-Embedding-2B (2,1 milliards de paramètres), selon Mistral",
+    "Recherche de vidéos : 64,0, contre 61,9 pour le même modèle",
+    "Matériel : une carte NVIDIA H100 ou H200, sur site ou en cloud privé",
+    "Poids sur Hugging Face ; adaptation possible avec Mistral Forge",
+    "Limites selon DataCamp : vidéos d'environ une minute, une entrée à la fois, pas de documents scannés"
+   ],
+   "sources": [
+    {
+     "label": "mistral.ai — Introducing Mistral Multimodal Embed",
+     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+     "primary": true
+    },
+    {
+     "label": "datacamp.com — Mistral Clipstral",
+     "url": "https://www.datacamp.com/blog/mistral-clipstral",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-mistral-crash-dynamics",
+   "actor": "Mistral",
+   "tag": "useful",
+   "theme": "autre",
+   "date": "2026-12-03",
+   "title": "Mistral Crash Dynamics : une IA prédit en quelques secondes la déformation d'une voiture au choc",
+   "resume": "Mistral présente un modèle de physique qui prédit la déformation d'un véhicule lors d'un choc frontal. Il a appris sur plus de 40 000 simulations de huit véhicules. Selon Mistral, il fait mieux que des modèles spécialisés par véhicule, et ses poids seront publiés en janvier 2027.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Culture industrielle : l'IA de simulation progresse, mais rien ne touche nos machines pour l'instant."
+   },
+   "chiffres": [
+    "Trois tailles : 29 millions, 358 millions et 1,5 milliard de paramètres",
+    "À 1,5 milliard : 2,7 % plus précis que les modèles spécialisés sur le déplacement, 4,8 % sur la déformation plastique, à égalité sur la contrainte",
+    "Nouveau véhicule (un camion) : 44 simulations suffisent, contre 108 pour le meilleur modèle appris sur un seul véhicule",
+    "Préversion réservée à quelques clients (Stellantis l'évalue) ; poids ouverts sur Hugging Face en janvier 2027",
+    "Adaptation sur un maillage de 30 millions de points avec une carte NVIDIA H200"
+   ],
+   "sources": [
+    {
+     "label": "mistral.ai — Introducing Mistral Crash Dynamics",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-gemini-4-live",
+   "actor": "Google DeepMind",
+   "tag": "useful",
+   "theme": "modeles",
+   "date": "2026-12-02",
+   "title": "Gemini 4 Live : la voix de Google répond trois fois plus vite",
+   "resume": "Google lance Gemini 4 Live pour converser à la voix en temps réel, et Gemini 4 Live Translate pour la traduction orale. Selon Google, le premier son arrive en 0,39 seconde, contre plus d'une seconde avant. Les modèles arrivent dans l'appli Gemini, Google Traduction et Meet, et en préversion pour les développeurs.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Hors du cadre de notre charte : rien à faire."
+   },
+   "chiffres": [
+    "Tau Voice v2 : 79,6 %, contre 65,1 % pour Gemini 3.8 Live, selon Google",
+    "Traduction : démarrage en moins de 2 secondes, contre plus de 3 pour Gemini 3.5 Live Translate",
+    "Plus de 2 000 voix, plus de 70 langues ; filigrane SynthID sur le son produit",
+    "Aucun prix ni identifiant de modèle dans l'annonce"
+   ],
+   "sources": [
+    {
+     "label": "blog.google — Introducing Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-claude-sonnet-4-5-retire",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "modeles",
+   "date": "2026-11-30",
+   "title": "Claude Sonnet 4.5 est retiré de l'API",
+   "resume": "Depuis le 30 novembre, Claude Sonnet 4.5 renvoie une erreur sur l'API. Le mode rapide disparaît aussi d'Opus 4.8 ; Anthropic conseille Sonnet 5.5 et Opus 5.5.",
+   "sources": [
+    {
+     "label": "platform.claude.com — release notes 30 nov.",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-claude-team-enterprise-admin",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "entreprise",
+   "date": "2026-12-02",
+   "title": "Claude Team et Enterprise : projets partagés en test, accès mobile contrôlé",
+   "resume": "Les projets partagés de Claude passent en test sur Team et Enterprise. Les administrateurs peuvent aussi limiter l'accès depuis l'appli mobile.",
+   "sources": [
+    {
+     "label": "claude.com — Control mobile app access",
+     "url": "https://claude.com/changelog/control-claude-mobile-access",
+     "primary": true
+    },
+    {
+     "label": "claude.com — Projects in beta on Team and Enterprise",
+     "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-claude-managed-agents-bedrock",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "entreprise",
+   "date": "2026-12-01",
+   "title": "Claude Managed Agents arrive sur Amazon Bedrock",
+   "resume": "Les agents gérés de Claude sont en test sur Amazon Bedrock, facturés par Amazon. Anthropic propose aussi Claude dans le centre de données du client, sur une infrastructure construite par Amazon.",
+   "sources": [
+    {
+     "label": "platform.claude.com — release notes 1er déc.",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#december-1-2026",
+     "primary": true
+    },
+    {
+     "label": "claude.com — Run Claude on premises via AWS AI Factories",
+     "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-mistral-vibe-slides",
+   "actor": "Mistral",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-12-03",
+   "title": "Vibe Slides : l'assistant de Mistral crée des présentations PowerPoint",
+   "resume": "Dans Vibe Work, Mistral génère et modifie des présentations PowerPoint à partir d'une demande ou d'un modèle. C'est en test public sur tous les forfaits payants.",
+   "sources": [
+    {
+     "label": "docs.mistral.ai — Vibe Slides (public preview)",
+     "url": "https://docs.mistral.ai/resources/release-notes/vibe-slides-public-preview",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-07-mistral-marquage-contenus",
+   "actor": "Mistral",
+   "tag": "info",
+   "theme": "autre",
+   "date": "2026-12-02",
+   "title": "Mistral marque les contenus produits par son IA",
+   "resume": "Mistral ajoute un filigrane et une signature aux contenus de son IA, avec un outil de vérification public. C'est actif d'office dans Vibe, désactivé par défaut dans l'API.",
+   "sources": [
+    {
+     "label": "mistral.ai — Content authenticity and detection tools",
+     "url": "https://mistral.ai/news/content-authenticity/",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  }
+ ],
+ "rien_de_notable": [
+  "OpenAI (aucun nouveau modèle ; annonces commerciales et fonctions de ChatGPT seulement)",
+  "Meta (aucune annonce trouvée dans la fenêtre)",
+  "DeepSeek",
+  "xAI",
+  "Cursor",
+  "Perplexity"
+ ],
+ "sources_footer": [
+  {
+   "label": "claude.com/changelog",
+   "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+  },
+  {
+   "label": "code.claude.com/changelog",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-337"
+  },
+  {
+   "label": "platform.claude.com — release notes",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026"
+  },
+  {
+   "label": "anthropic.com — déclaration commune sur le chiffrement",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+   "label": "mistral.ai/news",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+  },
+  {
+   "label": "huggingface.co — Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  }
+ ],
+ "prev": {
+  "href": "2026-11-29.html",
+  "title": "Claude transforme ses artefacts en applis de bureau ; aucun nouveau modèle cette semaine"
+ }
+}
