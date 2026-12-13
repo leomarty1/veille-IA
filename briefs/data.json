@@ -1,6 +1,123 @@
 {
   "briefs": [
     {
+      "date": "2026-12-14",
+      "filename": "2026-12-14.html",
+      "items_count": 13,
+      "by_tag": {
+        "lynxter": 2,
+        "useful": 5,
+        "info": 6
+      },
+      "by_actor": {
+        "Anthropic": 8,
+        "OpenAI": 1,
+        "Meta": 1,
+        "Google": 3,
+        "Mistral": 0
+      },
+      "mode": "hebdomadaire",
+      "title": "OpenAI sort GPT-6.3 Astra ; Claude retire Dispatch de Cowork",
+      "highlights": [
+        "GPT-6.3 Astra : le nouveau modèle phare d'OpenAI, au même prix",
+        "Cowork : Dispatch est retiré, ses données se récupèrent encore 30 jours",
+        "Claude Code : deux changements à connaître pour les tâches automatiques"
+      ],
+      "items": [
+        {
+          "slug": "2026-12-14-claude-dispatch-retire",
+          "title": "Cowork : Dispatch est retiré, ses données se récupèrent pendant au moins 30 jours",
+          "primary_url": "https://claude.com/changelog/dispatch-is-now-retired",
+          "tag": "lynxter",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-14-claude-code-2-1-339-346",
+          "title": "Claude Code 2.1.339 à 2.1.346 : deux changements à connaître pour les tâches automatiques",
+          "primary_url": "https://code.claude.com/docs/en/changelog#2-1-339",
+          "tag": "lynxter",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-14-openai-gpt-6-3-astra",
+          "title": "GPT-6.3 Astra : le nouveau modèle phare d'OpenAI, au même prix que le précédent",
+          "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "tag": "useful",
+          "actor": "OpenAI"
+        },
+        {
+          "slug": "2026-12-14-claude-cryptanalyse-regles",
+          "title": "Anthropic interdit d'utiliser Claude pour chercher à casser le chiffrement",
+          "primary_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "tag": "useful",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-14-claude-duet-ouvert",
+          "title": "Claude Duet sort de la préversion, mais pas encore en Europe",
+          "primary_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "tag": "useful",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-14-anthropic-rapport-risques",
+          "title": "Anthropic relève son évaluation de deux risques graves et repousse son prochain grand modèle",
+          "primary_url": "https://www.anthropic.com/news/risk-report-updates",
+          "tag": "useful",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-14-meta-muse-ember-1-1",
+          "title": "Muse Ember 1.1 : le petit modèle de Meta, 30 % moins cher",
+          "primary_url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "tag": "useful",
+          "actor": "Meta"
+        },
+        {
+          "slug": "2026-12-14-gemini-agent-minis-workspace",
+          "title": "Google intègre son agent Gemini et des « minis » dans Workspace",
+          "primary_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+          "tag": "info",
+          "actor": "Google DeepMind"
+        },
+        {
+          "slug": "2026-12-14-gemini-transcribe-1",
+          "title": "Gemini Transcribe 1 : deux modèles de Google pour transcrire la parole",
+          "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "tag": "info",
+          "actor": "Google DeepMind"
+        },
+        {
+          "slug": "2026-12-14-nano-banana-3",
+          "title": "Nano Banana 3 : le nouveau modèle d'images de Google",
+          "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "tag": "info",
+          "actor": "Google DeepMind"
+        },
+        {
+          "slug": "2026-12-14-claude-tag-slack",
+          "title": "Claude Tag dans Slack est disponible pour Team et Enterprise",
+          "primary_url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-14-claude-microsoft-365-ecriture",
+          "title": "Le connecteur Microsoft 365 de Claude peut maintenant écrire par défaut",
+          "primary_url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-14-claude-enterprise-centre-securite",
+          "title": "Claude Enterprise : le centre de sécurité et la gestion centralisée sortent de la bêta",
+          "primary_url": "https://claude.com/changelog/security-center-is-generally-available",
+          "tag": "info",
+          "actor": "Anthropic"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "filename": "2026-12-07.html",
       "items_count": 12,

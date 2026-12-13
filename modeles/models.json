@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "note": "Chaque chiffre porte sa source. official:true = publié par l'éditeur du modèle (ou par un autre éditeur reprenant un chiffre officiel) ; official:false = estimation tierce. Prix : tarif API standard en $ par million de tokens."
  },
  "families": {
@@ -253,6 +253,16 @@
    "name": "Mistral Embed",
    "actor": "Mistral",
    "tier": "ouvert"
+  },
+  "gemini-transcribe": {
+   "name": "Gemini Transcribe (parole)",
+   "actor": "Google",
+   "tier": "special"
+  },
+  "nano-banana": {
+   "name": "Nano Banana (images)",
+   "actor": "Google",
+   "tier": "special"
   }
  },
  "benchmarks": {
@@ -513,6 +523,24 @@
    "name": "Recherche de vidéos (moyenne Mistral)",
    "unit": "R@1",
    "what": "Même principe que la recherche d’images, appliqué à des vidéos courtes."
+  },
+  "terminal-bench-4-1": {
+   "name": "Terminal-Bench 4.1",
+   "unit": "%",
+   "what": "Mise à jour de Terminal-Bench 4.0 : des tâches en terminal menées seul par le modèle, de bout en bout.",
+   "short": "Terminal-Bench 4.1"
+  },
+  "vals-index-2-3": {
+   "name": "Vals Index v2.3",
+   "unit": "%",
+   "what": "Indice de Vals AI qui mesure le travail de bureau : finance, droit, code et documents.",
+   "short": "Vals Index"
+  },
+  "terminal-bench-4-1-aa": {
+   "name": "Terminal-Bench 4.1 (Artificial Analysis)",
+   "unit": "%",
+   "what": "Terminal-Bench 4.1 rejoué par Artificial Analysis avec son propre protocole : à ne pas comparer à la version des éditeurs.",
+   "short": "Terminal-Bench 4.1-AA"
   }
  },
  "models": [
@@ -4835,6 +4863,18 @@
      "official": true,
      "source": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
      "note": "table de Fable 5.2"
+    },
+    "terminal-bench-4-1": {
+     "value": 65.8,
+     "official": false,
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "chiffre publié par OpenAI dans l’annonce de GPT-6.3 Astra (effort moyen), pas par l’éditeur du modèle"
+    },
+    "vals-index-2-3": {
+     "value": 68.6,
+     "official": false,
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "chiffre publié par OpenAI dans l’annonce de GPT-6.3 Astra (effort moyen), pas par l’éditeur du modèle"
     }
    },
    "claims": [
@@ -4909,6 +4949,12 @@
      "official": false,
      "source": "https://www.anthropic.com/claude-haiku-5-5",
      "note": "mesuré et publié par Anthropic dans l'annonce de Haiku 5.5, pas par OpenAI"
+    },
+    "terminal-bench-4-1-aa": {
+     "value": 12.6,
+     "official": false,
+     "source": "https://research.meta.ai/blog/muse-ember-1-1",
+     "note": "chiffre publié par Meta dans l’annonce de Muse Ember 1.1, pas par l’éditeur du modèle"
     }
    },
    "claims": [
@@ -5266,6 +5312,12 @@
      "official": true,
      "source": "https://www.anthropic.com/claude-haiku-5-5",
      "note": "effort xhigh ; pas de score publié pour Haiku 4.5"
+    },
+    "terminal-bench-4-1-aa": {
+     "value": 33.3,
+     "official": false,
+     "source": "https://research.meta.ai/blog/muse-ember-1-1",
+     "note": "chiffre publié par Meta dans l’annonce de Muse Ember 1.1, pas par l’éditeur du modèle (effort max)"
     }
    },
    "claims": [
@@ -5610,6 +5662,18 @@
      "value": 73.4,
      "official": true,
      "source": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2"
+    },
+    "terminal-bench-4-1": {
+     "value": 65.8,
+     "official": false,
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "chiffre publié par OpenAI dans l’annonce de GPT-6.3 Astra (effort moyen), pas par l’éditeur du modèle"
+    },
+    "vals-index-2-3": {
+     "value": 70.4,
+     "official": false,
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "chiffre publié par OpenAI dans l’annonce de GPT-6.3 Astra (effort moyen), pas par l’éditeur du modèle"
     }
    },
    "claims": [
@@ -5671,7 +5735,14 @@
    "context_k": 1000,
    "output_k": null,
    "open_weights": false,
-   "scores": {},
+   "scores": {
+    "terminal-bench-4-1-aa": {
+     "value": 41.9,
+     "official": true,
+     "source": "https://research.meta.ai/blog/muse-ember-1-1",
+     "note": "table de Muse Ember 1.1 (Meta)"
+    }
+   },
    "claims": [
     {
      "text": "Selon Meta, plus de capacité par dollar que Claude Haiku 5.5 et GPT-6 Luna dans tous les réglages de raisonnement (annonce non lue, rapportée par la presse).",
@@ -5797,6 +5868,18 @@
      "official": true,
      "source": "https://neuraltrust.ai/blog/gemini-4-neon",
      "note": "presse, d’après la table de Google ; Gemini 4 Carbon 64,8 % dans la même table"
+    },
+    "terminal-bench-4-1": {
+     "value": 61.2,
+     "official": false,
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "chiffre publié par OpenAI dans l’annonce de GPT-6.3 Astra (effort moyen), pas par l’éditeur du modèle"
+    },
+    "vals-index-2-3": {
+     "value": 69.8,
+     "official": false,
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "chiffre publié par OpenAI dans l’annonce de GPT-6.3 Astra (effort moyen), pas par l’éditeur du modèle"
     }
    },
    "claims": [
@@ -5963,6 +6046,178 @@
    ],
    "confidence": "uncertain",
    "notes": "Licence Apache 2.0, mémoire de travail d’environ 1 million de tokens. Date : décembre 2026 selon la fiche officielle ; 4 déc. d’après la presse. Le tableau de scores officiel est une image non lue : aucun score repris. Qwen3.6-35B-A3B (prédécesseur) absent de la base."
+  },
+  {
+   "id": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "actor": "OpenAI",
+   "family": "gpt-astra",
+   "replaces": "gpt-6-2-astra",
+   "date": "2026-12-11",
+   "status": "ga",
+   "price_in": 8,
+   "price_out": 40,
+   "context_k": 1050,
+   "output_k": 128,
+   "open_weights": false,
+   "scores": {
+    "terminal-bench-4-1": {
+     "value": 67.3,
+     "official": true,
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "effort moyen ; coût par tâche 4,40 $"
+    },
+    "vals-index-2-3": {
+     "value": 71.7,
+     "official": true,
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "effort moyen ; coût par tâche 15,94 $"
+    }
+   },
+   "claims": [
+    {
+     "text": "selon OpenAI, meilleur score et coût par tâche plus bas que Claude Opus 5.5 sur les 9 tests de son tableau ; Claude Fable 5.2 reste devant sur l’indice Artificial Analysis (64,8 contre 64,0) et FrontierCode-AA 2.0 (48,8 % contre 48,4 %)",
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "text": "Terminal-Bench 4.1 : coût par tâche 4,40 $, contre 14,30 $ pour Opus 5.5 et 49,98 $ pour Fable 5.2, selon OpenAI",
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "text": "aucun score commun publié avec GPT-6.2 Astra ; préféré dans près de 4 comparaisons sur 5 sur 855 demandes de développement d’interfaces, selon OpenAI",
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "text": "comprend pour la première fois le son et la vidéo ; « mode persistant » jusqu’à 24 heures sur un problème dans Codex et l’API",
+     "source": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "en_clair": "Le nouveau modèle phare d’OpenAI, au même prix que GPT-6.2 Astra. Selon OpenAI, il devance Claude Opus 5.5 sur ses 9 tests, pour un coût par tâche plus bas.",
+   "sources": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+   ],
+   "confidence": "verified",
+   "notes": "Sorti le 11 déc. 2026 (date d’après MarkTechPost ; la page d’OpenAI dit « à partir d’aujourd’hui »). ChatGPT et Codex pour Plus, Pro, Business, Edu et Enterprise ; API gpt-6.3-astra. 8 $ / 40 $ par M tokens, 0,40 $ en cache (OpenAI). Mémoire de travail 1 050 000 tokens et 128 000 en sortie selon MarkTechPost (absent de la page d’OpenAI). Tarif long contexte au-delà de 272 000 tokens : 16 $ / 60 $ selon MarkTechPost."
+  },
+  {
+   "id": "muse-ember-1-1",
+   "name": "Muse Ember 1.1",
+   "actor": "Meta",
+   "family": "muse-ember",
+   "replaces": "muse-ember",
+   "date": "2026-12-08",
+   "status": "ga",
+   "price_in": 0.07,
+   "price_out": 0.35,
+   "context_k": 1000,
+   "output_k": 512,
+   "open_weights": false,
+   "scores": {
+    "terminal-bench-4-1-aa": {
+     "value": 54,
+     "official": true,
+     "source": "https://research.meta.ai/blog/muse-ember-1-1"
+    }
+   },
+   "claims": [
+    {
+     "text": "selon Meta, devant Claude Haiku 5.5 sur 11 de ses 12 tests ; Haiku 5.5 reste devant sur FrontierCode 2.0.1-AA (34,9 contre 29,7)",
+     "source": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+     "text": "prix 30 % sous Muse Ember 1.0, sans supplément pour les longues demandes ; gratuit jusqu’au 15 décembre 2026",
+     "source": "https://research.meta.ai/blog/muse-ember-1-1"
+    }
+   ],
+   "en_clair": "Le petit modèle bon marché de Meta, pensé pour les sous-tâches d’agents. Selon Meta, il progresse sur presque tous ses tests et devance Claude Haiku 5.5.",
+   "sources": [
+    "https://research.meta.ai/blog/muse-ember-1-1"
+   ],
+   "confidence": "verified",
+   "notes": "Annoncé le 8 déc. 2026. Meta Model API et Muse Code (muse-ember-1.1) ; aussi Google Cloud, Cloudflare, Oracle, OpenRouter, Vercel, Box. Poids non publiés (non mentionnés). Mémoire de travail 1 M tokens, sortie jusqu’à 512 000 tokens (note de bas de page de Meta)."
+  },
+  {
+   "id": "gemini-transcribe-1",
+   "name": "Gemini Transcribe 1",
+   "actor": "Google",
+   "family": "gemini-transcribe",
+   "replaces": null,
+   "date": "2026-12-10",
+   "status": "ga",
+   "price_in": null,
+   "price_out": null,
+   "context_k": null,
+   "output_k": null,
+   "open_weights": false,
+   "scores": {},
+   "claims": [
+    {
+     "text": "transcription d’enregistrements jusqu’à 8 heures, 93 langues, horodatage par mot ; environ 30 % plus rapide que Gemini 3.5 Transcribe, selon Google",
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "text": "taux d’erreur sur les mots de 2,2 % selon le classement d’Artificial Analysis cité par Google",
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    }
+   ],
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+   ],
+   "confidence": "verified",
+   "notes": "Annoncé le 10 déc. 2026, API Gemini et AI Studio ; prix non publié dans l’annonce. Prédécesseur Gemini 3.5 Transcribe absent de la base."
+  },
+  {
+   "id": "gemini-transcribe-live-1",
+   "name": "Gemini Transcribe Live 1",
+   "actor": "Google",
+   "family": "gemini-transcribe",
+   "replaces": null,
+   "date": "2026-12-10",
+   "status": "ga",
+   "price_in": null,
+   "price_out": null,
+   "context_k": null,
+   "output_k": null,
+   "open_weights": false,
+   "scores": {},
+   "claims": [
+    {
+     "text": "transcription en direct dans 88 langues, y compris les appels téléphoniques ; taux d’erreur sur les mots de 2,6 % en direct selon le classement d’Artificial Analysis cité par Google",
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    }
+   ],
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+   ],
+   "confidence": "verified",
+   "notes": "Annoncé le 10 déc. 2026 ; identifiant gemini-transcribe-live-1. Prix non publié dans l’annonce."
+  },
+  {
+   "id": "nano-banana-3",
+   "name": "Nano Banana 3",
+   "actor": "Google",
+   "family": "nano-banana",
+   "replaces": null,
+   "date": "2026-12-08",
+   "status": "ga",
+   "price_in": null,
+   "price_out": null,
+   "context_k": null,
+   "output_k": null,
+   "open_weights": false,
+   "scores": {},
+   "claims": [
+    {
+     "text": "isole un objet, sépare une image en calques modifiables, fond transparent ; sortie en 1K et 2K, agrandissement jusqu’en 8K ; filigrane SynthID sur chaque image",
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    }
+   ],
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ],
+   "confidence": "verified",
+   "notes": "Annoncé le 8 déc. 2026 : appli Gemini, Search, Docs, Slides, Flow, API Gemini (forfait payant). Ni prix, ni identifiant, ni score dans l’annonce. Les versions précédentes (Nano Banana, Nano Banana Pro) sont absentes de la base."
   }
  ]
 }

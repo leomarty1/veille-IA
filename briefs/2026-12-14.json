@@ -1,0 +1,448 @@
+{
+ "schema": 2,
+ "date": "2026-12-14",
+ "period": "7 → 14 décembre 2026",
+ "title": "OpenAI sort GPT-6.3 Astra ; Claude retire Dispatch de Cowork",
+ "description": "Veille IA du 7 au 14 décembre 2026 : GPT-6.3 Astra, retrait de Dispatch dans Cowork, Claude Code 2.1.339 à 2.1.346, règles d'Anthropic sur le chiffrement, rapport sur les risques, Claude Duet, Muse Ember 1.1, Gemini Transcribe 1 et Nano Banana 3. Ce que ça change pour Lynxter.",
+ "lead": "La semaine est dominée par GPT-6.3 Astra, le nouveau modèle phare d'OpenAI. Pour nous, une action possible : sauvegarder ses données Dispatch si on utilisait cette bêta de Cowork. Claude Code change deux comportements à surveiller dans les tâches automatiques. Aucun nouveau modèle ouvert notable.",
+ "actors_scanned": 10,
+ "en_30s": [
+  "<strong>OpenAI</strong> sort GPT-6.3 Astra, au même prix que la version précédente. Selon OpenAI, il devance Claude Opus 5.5 sur ses 9 tests, pour un coût par tâche plus bas.",
+  "Côté Claude, <strong>Dispatch</strong> est retiré de Cowork : récupérer ses données si on l'utilisait. Claude Code passe de 2.1.339 à 2.1.346, sans faille annoncée, avec deux changements qui peuvent gêner les tâches automatiques.",
+  "<strong>Anthropic</strong> relève son évaluation de deux risques graves et repousse à janvier l'entraînement de son prochain grand modèle. Il interdit aussi d'utiliser Claude pour chercher à casser le chiffrement."
+ ],
+ "highlights": [
+  "GPT-6.3 Astra : le nouveau modèle phare d'OpenAI, au même prix",
+  "Cowork : Dispatch est retiré, ses données se récupèrent encore 30 jours",
+  "Claude Code : deux changements à connaître pour les tâches automatiques"
+ ],
+ "pour_lynxter": [
+  {
+   "verdict": "a-faire",
+   "titre": "Sauvegarder ses données Dispatch, si on utilisait cette bêta",
+   "pourquoi": "Dispatch permettait d'envoyer une tâche à Cowork depuis son téléphone. Il est retiré depuis le 11 décembre. La mémoire et les conversations se récupèrent dans l'appli de bureau, au moins 30 jours après l'avis. Les tâches planifiées créées dans Dispatch s'arrêtent : les recréer dans Cowork en ligne.",
+   "qui": "Utilisateurs de Cowork qui ont essayé Dispatch",
+   "charte": "ok",
+   "items": [
+    "2026-12-14-claude-dispatch-retire"
+   ]
+  },
+  {
+   "verdict": "a-surveiller",
+   "titre": "Claude Code : deux changements peuvent bloquer une tâche automatique",
+   "pourquoi": "Depuis la 2.1.340, le mode « accepter les modifications » demande avant chaque déplacement de fichier, même dans une tâche planifiée. Depuis la 2.1.341, le bac à sable ne lit plus les identifiants enregistrés. Aucune faille n'est annoncée. Si une de nos routines s'arrête sur une de ces étapes, la cause est probablement là.",
+   "qui": "Développement, support",
+   "charte": "ok",
+   "items": [
+    "2026-12-14-claude-code-2-1-339-346"
+   ]
+  },
+  {
+   "verdict": "a-surveiller",
+   "titre": "GPT-6.3 Astra : un concurrent direct d'Opus 5.5, selon OpenAI",
+   "pourquoi": "OpenAI garde le prix de GPT-6.2 Astra : 8 $ et 40 $ par million de tokens, contre 4 $ et 20 $ pour Opus 5.5. Selon ses propres mesures, il coûte pourtant moins cher par tâche. ChatGPT reste réservé aux données publiques. Rien à changer : à comparer quand des tests indépendants paraîtront.",
+   "qui": "Direction",
+   "charte": "vert",
+   "items": [
+    "2026-12-14-openai-gpt-6-3-astra"
+   ]
+  },
+  {
+   "verdict": "rien",
+   "titre": "Duet, règles sur le chiffrement, rapport sur les risques : rien à faire",
+   "pourquoi": "Claude Duet n'est pas encore ouvert en France. La nouvelle règle d'Anthropic sur le chiffrement ne touche pas nos usages. Le rapport sur les risques ne change rien aux modèles disponibles. Les nouveautés de Google et Meta sont hors charte.",
+   "qui": "—",
+   "charte": null,
+   "items": [
+    "2026-12-14-claude-duet-ouvert",
+    "2026-12-14-claude-cryptanalyse-regles",
+    "2026-12-14-anthropic-rapport-risques"
+   ]
+  }
+ ],
+ "modeles": [
+  {
+   "id": "gpt-6-3-astra",
+   "item": "2026-12-14-openai-gpt-6-3-astra",
+   "en_clair": "Le nouveau modèle phare d'OpenAI, pour le code, l'analyse et le travail de bureau. Il comprend pour la première fois le son et la vidéo. Même prix que GPT-6.2 Astra ; aucun test commun publié avec lui.",
+   "verdict": "a-surveiller",
+   "pour_nous": "Concurrent d'Opus 5.5 ; ChatGPT : données publiques seulement."
+  },
+  {
+   "id": "muse-ember-1-1",
+   "item": "2026-12-14-meta-muse-ember-1-1",
+   "en_clair": "Le petit modèle bon marché de Meta, pensé pour les sous-tâches d'agents. Selon Meta, il progresse sur presque tous ses tests par rapport à la version 1.0 et devance Claude Haiku 5.5.",
+   "verdict": "rien",
+   "pour_nous": "Hors du cadre de notre charte."
+  }
+ ],
+ "items": [
+  {
+   "slug": "2026-12-14-claude-dispatch-retire",
+   "actor": "Anthropic",
+   "tag": "lynxter",
+   "theme": "outils",
+   "date": "2026-12-11",
+   "title": "Cowork : Dispatch est retiré, ses données se récupèrent pendant au moins 30 jours",
+   "resume": "Dispatch, une bêta de Cowork qui permettait d'envoyer une tâche depuis son téléphone à son ordinateur, est retiré pour tous depuis le 11 décembre. Cowork en ligne et les projets prennent le relais. La mémoire et les conversations se récupèrent dans l'appli de bureau, au moins 30 jours après l'avis de retrait.",
+   "pour_nous": {
+    "verdict": "a-faire",
+    "texte": "Si l'un de nous utilisait Dispatch : sauvegarder mémoire et conversations depuis l'appli de bureau, et recréer dans Cowork en ligne les tâches planifiées qui y vivaient."
+   },
+   "chiffres": [
+    "Où : Réglages › Appli de bureau, sur l'ordinateur utilisé avec Dispatch, carte « Dispatch is going away »",
+    "« Copy to project » (Pro, Max, Ultra) crée un projet privé « Claude Dispatch » ; « Download files » enregistre une archive zip",
+    "Forfaits Team, Enterprise et Free : téléchargement seulement ; mémoire, historique et liste des tâches planifiées inclus",
+    "Délai : au moins 30 jours après l'apparition de l'avis, sans date fixe",
+    "Tâches planifiées créées dans Dispatch et restées sur l'ordinateur : arrêtées ; celles déjà passées dans le cloud continuent",
+    "Remote Control de Claude Code n'est pas touché"
+   ],
+   "sources": [
+    {
+     "label": "claude.com — Dispatch is now retired (11 déc.)",
+     "url": "https://claude.com/changelog/dispatch-is-now-retired",
+     "primary": true
+    },
+    {
+     "label": "support.claude.com — What happened to Dispatch in Claude Cowork",
+     "url": "https://support.claude.com/en/articles/13947068-what-happened-to-dispatch-in-claude-cowork",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-claude-code-2-1-339-346",
+   "actor": "Anthropic",
+   "tag": "lynxter",
+   "theme": "outils",
+   "date": "2026-12-11",
+   "title": "Claude Code 2.1.339 à 2.1.346 : deux changements à connaître pour les tâches automatiques",
+   "resume": "Six versions de Claude Code sortent du 7 au 11 décembre. Les commandes isolées dans le bac à sable ne lisent plus les identifiants enregistrés, et le mode « accepter les modifications » demande avant chaque déplacement de fichier. Aucune faille de sécurité n'est annoncée.",
+   "pour_nous": {
+    "verdict": "a-surveiller",
+    "texte": "Si une routine s'arrête sur un déplacement de fichier ou un accès à un serveur, ces changements sont la piste à vérifier en premier. Sinon, la mise à jour habituelle suffit."
+   },
+   "chiffres": [
+    "2.1.339 (7 déc.) : Haiku 5.5 dans <code>/model</code> sur Bedrock, Vertex et Foundry ; les tâches planifiées récurrentes ne sautent plus de passage après une reprise",
+    "2.1.340 (8 déc.) : le mode accept edits demande avant chaque <code>mv</code> ; en mode headless, en arrière-plan ou planifié, il faut une règle comme <code>Bash(mv *)</code>",
+    "2.1.341 (9 déc.) : les commandes en sandbox ne lisent plus les identifiants SSH, cloud et similaires ; à rouvrir avec <code>sandbox.filesystem.allowRead</code>. Une tâche planifiée ne tourne plus dans plusieurs sessions à la fois",
+    "2.1.345 (10 déc.) : un message signalé comme cryptanalyse passe d'Opus 5.5 à Opus 5, et de Fable 5.2 à Fable 5.1 ; en mode auto, les commandes en sandbox sont vérifiées comme les autres",
+    "2.1.346 (11 déc.) : <code>claude mcp get</code> masque les valeurs secrètes ; le programme Claude Code devient en lecture seule dans le sandbox",
+    "Dates de sortie lues sur le registre npm ; contenu lu dans le CHANGELOG du dépôt anthropics/claude-code ; pas de version 2.1.342 à 2.1.344 publiée"
+   ],
+   "sources": [
+    {
+     "label": "code.claude.com — changelog 2.1.339",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-339",
+     "primary": true
+    },
+    {
+     "label": "code.claude.com — changelog 2.1.346",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-346",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-openai-gpt-6-3-astra",
+   "actor": "OpenAI",
+   "tag": "useful",
+   "theme": "modeles",
+   "date": "2026-12-11",
+   "title": "GPT-6.3 Astra : le nouveau modèle phare d'OpenAI, au même prix que le précédent",
+   "resume": "OpenAI sort GPT-6.3 Astra dans ChatGPT, Codex et son API, pour les abonnés payants. Le prix ne change pas : 8 $ et 40 $ par million de tokens. Selon OpenAI, il devance Claude Opus 5.5 sur ses 9 tests et Fable 5.2 sur 7, pour un coût par tâche plus bas.",
+   "pour_nous": {
+    "verdict": "a-surveiller",
+    "texte": "Concurrent direct d'Opus 5.5, selon des chiffres d'OpenAI. ChatGPT reste réservé aux données publiques : rien à changer, à comparer quand des tests indépendants paraîtront."
+   },
+   "chiffres": [
+    "Terminal-Bench 4.1 : 67,3 %, contre 65,8 % pour Claude Opus 5.5 et Fable 5.2, selon OpenAI (effort moyen)",
+    "Vals Index v2.3 : 71,7 %, contre 68,6 % pour Opus 5.5 et 70,4 % pour Fable 5.2, selon OpenAI",
+    "Coût par tâche sur Terminal-Bench 4.1 : 4,40 $, contre 14,30 $ pour Opus 5.5 et 49,98 $ pour Fable 5.2, selon OpenAI",
+    "Fable 5.2 reste devant sur l'indice Artificial Analysis (64,8 contre 64,0) et sur FrontierCode-AA 2.0 (48,8 % contre 48,4 %)",
+    "Aucun score commun publié avec GPT-6.2 Astra ; préféré dans près de 4 comparaisons sur 5 pour créer des interfaces, selon OpenAI",
+    "Identifiant <code>gpt-6.3-astra</code> ; 0,40 $ en cache ; mémoire de travail d'environ 1 050 000 tokens selon MarkTechPost",
+    "Comprend pour la première fois le son et la vidéo ; « mode persistant » jusqu'à 24 heures sur un même problème dans Codex et l'API"
+   ],
+   "sources": [
+    {
+     "label": "openai.com — Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "primary": true
+    },
+    {
+     "label": "marktechpost.com — OpenAI releases GPT-6.3 Astra",
+     "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-claude-cryptanalyse-regles",
+   "actor": "Anthropic",
+   "tag": "useful",
+   "theme": "autre",
+   "date": "2026-12-08",
+   "title": "Anthropic interdit d'utiliser Claude pour chercher à casser le chiffrement",
+   "resume": "Depuis le 8 décembre, la politique d'usage de Claude interdit de développer des méthodes nouvelles pour casser le chiffrement courant. Des garde-fous renforcés tournent sur Opus 5.5, Fable 5.2 et Mythos 5.2. Ajouter du chiffrement à une appli ou trouver un bug dans du code de chiffrement reste permis.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Nos usages ne sont pas concernés. Si une demande légitime est bloquée par erreur, la signaler à Anthropic depuis Claude Code."
+   },
+   "chiffres": [
+    "Moins de 0,006 % des sessions sur Opus touchées, selon Anthropic",
+    "Couvre aussi les chiffrements post-quantiques et la conception de protocoles sécurisés",
+    "Claude Code 2.1.345 : un message signalé passe d'Opus 5.5 à Opus 5, et de Fable 5.2 à Fable 5.1",
+    "Fait suite à l'alerte commune d'Anthropic et OpenAI du 5 décembre sur les faiblesses du chiffrement"
+   ],
+   "sources": [
+    {
+     "label": "claude.com — Cyber safeguards for cryptanalysis (8 déc.)",
+     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-claude-duet-ouvert",
+   "actor": "Anthropic",
+   "tag": "useful",
+   "theme": "outils",
+   "date": "2026-12-10",
+   "title": "Claude Duet sort de la préversion, mais pas encore en Europe",
+   "resume": "Claude Duet est une appli où Claude prend l'initiative : il relance, accomplit des tâches et continue quand on s'absente. Depuis le 10 décembre, il est inclus sans liste d'attente dans les forfaits Pro, Max, Ultra et Team, dans plus de 150 pays. L'Espace économique européen, le Royaume-Uni et la Suisse viendront ensuite.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Pas disponible en France pour l'instant : rien à faire."
+   },
+   "chiffres": [
+    "Tourne sur Claude Opus 5.5 ; même plafond d'usage que le reste de Claude",
+    "Sur iOS, Android et claude.ai ; travaille dans sa propre machine virtuelle, sans que l'ordinateur reste allumé",
+    "Ne voit jamais directement les mots de passe ; un envoi de mail ou un achat demande un accord",
+    "Préversion ouverte le 21 octobre, aux États-Unis seulement, sur liste d'attente"
+   ],
+   "sources": [
+    {
+     "label": "claude.com — Claude Duet out of research preview (10 déc.)",
+     "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+     "primary": true
+    },
+    {
+     "label": "claude.com — Introducing Claude Duet (mise à jour du 10 déc.)",
+     "url": "https://claude.com/blog/claude-duet",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-anthropic-rapport-risques",
+   "actor": "Anthropic",
+   "tag": "useful",
+   "theme": "autre",
+   "date": "2026-12-10",
+   "title": "Anthropic relève son évaluation de deux risques graves et repousse son prochain grand modèle",
+   "resume": "Anthropic met à jour son rapport d'août sur les risques graves de l'IA. Le risque qu'un modèle agisse contre les intentions de ses concepteurs passe de « très faible » à « faible ». Celui d'une IA qui accélère seule la recherche en IA devient « incertain », et l'entraînement du prochain grand modèle est repoussé à janvier.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Aucun effet sur nos outils ni sur les modèles disponibles."
+   },
+   "chiffres": [
+    "Raison donnée : le modèle interne le plus avancé (« Model 7 ») est nettement plus capable ; aucun incident interne en cause, selon Anthropic",
+    "Principal motif du classement « incertain » : la sécurité informatique",
+    "Petites expériences non suspendues ; essai d'un délai de 14 jours avant d'utiliser un nouveau modèle pour la recherche",
+    "Selon Al Jazeera : plus de 100 personnes réaffectées aux travaux de sécurité ; chiffre absent de la page d'Anthropic",
+    "Prochain rapport complet annoncé « dans les prochains mois »"
+   ],
+   "sources": [
+    {
+     "label": "anthropic.com — Risk Report updates (10 déc.)",
+     "url": "https://www.anthropic.com/news/risk-report-updates",
+     "primary": true
+    },
+    {
+     "label": "aljazeera.com — Anthropic says catastrophic AI risks have grown",
+     "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-meta-muse-ember-1-1",
+   "actor": "Meta",
+   "tag": "useful",
+   "theme": "modeles",
+   "date": "2026-12-08",
+   "title": "Muse Ember 1.1 : le petit modèle de Meta, 30 % moins cher",
+   "resume": "Meta sort Muse Ember 1.1, son petit modèle pour les sous-tâches d'agents, accessible par son API. Il coûte 0,07 $ et 0,35 $ par million de tokens, 30 % de moins que la version 1.0. Selon Meta, il devance Claude Haiku 5.5 sur 11 de ses 12 tests.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Hors du cadre de notre charte, et poids non publiés : rien à faire."
+   },
+   "chiffres": [
+    "Terminal-Bench 4.1-AA : 54,0, contre 41,9 pour Muse Ember 1.0 et 33,3 pour Claude Haiku 5.5, selon Meta",
+    "Claude Haiku 5.5 reste devant sur FrontierCode 2.0.1-AA : 34,9 contre 29,7",
+    "Gratuit jusqu'au 15 décembre ; mémoire de travail d'un million de tokens",
+    "Identifiant <code>muse-ember-1.1</code> ; aussi sur Google Cloud, Cloudflare, Oracle, OpenRouter et Vercel"
+   ],
+   "sources": [
+    {
+     "label": "research.meta.ai — Muse Ember 1.1",
+     "url": "https://research.meta.ai/blog/muse-ember-1-1",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-gemini-agent-minis-workspace",
+   "actor": "Google DeepMind",
+   "tag": "info",
+   "theme": "entreprise",
+   "date": "2026-12-09",
+   "title": "Google intègre son agent Gemini et des « minis » dans Workspace",
+   "resume": "Google ajoute à Gmail, Docs et Drive un agent qui mène des tâches en plusieurs étapes, et des « minis » dédiés à un rôle. Le déploiement est progressif sur les forfaits Business.",
+   "sources": [
+    {
+     "label": "workspace.google.com — Introducing the Gemini agent and minis",
+     "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-gemini-transcribe-1",
+   "actor": "Google DeepMind",
+   "tag": "info",
+   "theme": "modeles",
+   "date": "2026-12-10",
+   "title": "Gemini Transcribe 1 : deux modèles de Google pour transcrire la parole",
+   "resume": "Le premier transcrit des enregistrements jusqu'à 8 heures dans 93 langues, le second transcrit en direct dans 88 langues. Ils sont disponibles dans l'API Gemini depuis le 10 décembre.",
+   "sources": [
+    {
+     "label": "blog.google — Gemini Transcribe 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-nano-banana-3",
+   "actor": "Google DeepMind",
+   "tag": "info",
+   "theme": "modeles",
+   "date": "2026-12-08",
+   "title": "Nano Banana 3 : le nouveau modèle d'images de Google",
+   "resume": "Il isole un objet, sépare une image en calques modifiables et agrandit jusqu'en 8K. Il arrive dans l'appli Gemini, Docs, Slides et l'API payante depuis le 8 décembre.",
+   "sources": [
+    {
+     "label": "blog.google — Nano Banana 3",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-claude-tag-slack",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "entreprise",
+   "date": "2026-12-08",
+   "title": "Claude Tag dans Slack est disponible pour Team et Enterprise",
+   "resume": "Claude Tag, l'agent de Claude qui travaille dans les discussions d'équipe sur Slack, sort de la préversion pour les forfaits Team et Enterprise.",
+   "sources": [
+    {
+     "label": "claude.com — Claude Tag in Slack is generally available",
+     "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-claude-microsoft-365-ecriture",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-12-09",
+   "title": "Le connecteur Microsoft 365 de Claude peut maintenant écrire par défaut",
+   "resume": "Les outils d'écriture du connecteur Microsoft 365 s'activent progressivement par défaut. Pour les connecteurs ajoutés avant le 9 novembre, Claude demande toujours avant d'agir.",
+   "sources": [
+    {
+     "label": "claude.com — Microsoft 365 write tools turning on",
+     "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-14-claude-enterprise-centre-securite",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "entreprise",
+   "date": "2026-12-09",
+   "title": "Claude Enterprise : le centre de sécurité et la gestion centralisée sortent de la bêta",
+   "resume": "Le centre de sécurité de Claude Enterprise et la gestion de plusieurs organisations depuis un seul compte sont disponibles pour tous. Une API permet aussi de gérer les adresses réseau autorisées.",
+   "sources": [
+    {
+     "label": "claude.com — Security Center is generally available",
+     "url": "https://claude.com/changelog/security-center-is-generally-available",
+     "primary": true
+    },
+    {
+     "label": "claude.com — Centralized management is generally available",
+     "url": "https://claude.com/changelog/centralized-management-is-generally-available",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  }
+ ],
+ "rien_de_notable": [
+  "Mistral (aucune annonce depuis le 3 décembre ; un partenariat avec Tata Consultancy Services seulement)",
+  "xAI (Grok 4.8 évoqué par la presse ; aucune annonce officielle trouvée)",
+  "Alibaba / Qwen (aucun nouveau modèle ; petite mise à jour de Qwen4-35B-A3B le 7 décembre)",
+  "DeepSeek",
+  "Cursor",
+  "Perplexity"
+ ],
+ "sources_footer": [
+  {
+   "label": "openai.com — GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "label": "claude.com/changelog",
+   "url": "https://claude.com/changelog/dispatch-is-now-retired"
+  },
+  {
+   "label": "code.claude.com/changelog",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-346"
+  },
+  {
+   "label": "anthropic.com — Risk Report updates",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "label": "research.meta.ai — Muse Ember 1.1",
+   "url": "https://research.meta.ai/blog/muse-ember-1-1"
+  },
+  {
+   "label": "blog.google — Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  }
+ ],
+ "prev": {
+  "href": "2026-12-07.html",
+  "title": "Claude Design ferme son ancien site le 14 décembre ; deux modèles ouverts à suivre"
+ }
+}
