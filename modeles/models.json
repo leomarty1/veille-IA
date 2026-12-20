@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "note": "Chaque chiffre porte sa source. official:true = publié par l'éditeur du modèle (ou par un autre éditeur reprenant un chiffre officiel) ; official:false = estimation tierce. Prix : tarif API standard en $ par million de tokens."
  },
  "families": {
@@ -263,6 +263,16 @@
    "name": "Nano Banana (images)",
    "actor": "Google",
    "tier": "special"
+  },
+  "gemini-hydrogen": {
+   "name": "Gemini Hydrogen / Helium",
+   "actor": "Google",
+   "tier": "milieu"
+  },
+  "mistral-5": {
+   "name": "Mistral 5",
+   "actor": "Mistral",
+   "tier": "ouvert"
   }
  },
  "benchmarks": {
@@ -6218,6 +6228,135 @@
    ],
    "confidence": "verified",
    "notes": "Annoncé le 8 déc. 2026 : appli Gemini, Search, Docs, Slides, Flow, API Gemini (forfait payant). Ni prix, ni identifiant, ni score dans l’annonce. Les versions précédentes (Nano Banana, Nano Banana Pro) sont absentes de la base."
+  },
+  {
+   "id": "gemini-helium",
+   "name": "Gemini Helium",
+   "actor": "Google",
+   "family": "gemini-hydrogen",
+   "replaces": null,
+   "date": "2026-12-18",
+   "status": "ga",
+   "price_in": 1.5,
+   "price_out": 7.5,
+   "context_k": 1000,
+   "output_k": 128,
+   "open_weights": false,
+   "scores": {
+    "terminal-bench-4-1": {
+     "value": 60,
+     "official": true,
+     "source": "https://deepmind.google/models/model-cards/gemini-helium/",
+     "note": "table de Google, version « cheating adjusted » ; Gemini Hydrogen 59,7 %, Claude Sonnet 5.5 63,9 %, GPT-6.1 Terra 53,3 % dans la même table"
+    },
+    "terminal-bench-science": {
+     "value": 61,
+     "official": true,
+     "source": "https://deepmind.google/models/model-cards/gemini-helium/",
+     "note": "table de Google ; Gemini Hydrogen 52,9 %, Claude Sonnet 5.5 59,9 %, GPT-6.1 Terra 58,3 % dans la même table"
+    },
+    "aa-briefcase": {
+     "value": 1753,
+     "official": true,
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "note": "effort xhigh, selon Google : +190 points sur Gemini Hydrogen"
+    }
+   },
+   "claims": [
+    {
+     "text": "selon Google, aussi intelligent que Gemini Hydrogen à son réglage par défaut, avec plus de 40 % de tokens de sortie en moins",
+     "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "text": "selon Google, devant Claude Sonnet 5.5 sur 9 des 10 tests de sa table ; Sonnet 5.5 reste devant sur Terminal-Bench 4.1 (63,9 % contre 60,0 %)",
+     "source": "https://deepmind.google/models/model-cards/gemini-helium/"
+    },
+    {
+     "text": "même prix que Gemini Hydrogen, selon la presse",
+     "source": "https://letsdatascience.com/news/google-releases-gemini-helium-to-replace-hydrogen-at-same-pr-a8b180f1"
+    }
+   ],
+   "en_clair": "Le modèle rapide et bon marché de Google pour les gros volumes de tâches. Il prend la suite de Gemini Hydrogen au même prix, avec des réponses plus courtes.",
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://deepmind.google/models/model-cards/gemini-helium/"
+   ],
+   "confidence": "verified",
+   "notes": "Annoncé le 18 déc. 2026. Dérivé de Gemini 4 Hydrogen (absent de la base). Appli Gemini, API Gemini, AI Studio, Antigravity, AI Mode, Workspace. Mémoire de travail 1 M tokens ; sortie jusqu’à 128 000 tokens par défaut selon la fiche du modèle (65 536 selon la presse). Aucune date de retrait annoncée pour Hydrogen."
+  },
+  {
+   "id": "mistral-5-flash",
+   "name": "Mistral 5 Flash",
+   "actor": "Mistral",
+   "family": "mistral-5",
+   "replaces": null,
+   "date": "2026-12-17",
+   "status": "preview",
+   "price_in": 0.21,
+   "price_out": 0.6,
+   "context_k": 1000,
+   "output_k": null,
+   "open_weights": true,
+   "scores": {},
+   "claims": [
+    {
+     "text": "40,4 à l’indice d’intelligence d’Artificial Analysis (v5.0.2), chiffre tiers repris par Mistral",
+     "source": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "text": "selon Mistral, 77 % de réussite sur 200 vraies modifications de code de son propre dépôt, contre 60 % pour Mistral Large 4",
+     "source": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "text": "selon Mistral, devant Claude Opus 5.5 sur son test interne d’inspection de modèles CAO",
+     "source": "https://mistral.ai/news/mistral-5/"
+    }
+   ],
+   "en_clair": "Le plus grand des deux nouveaux modèles ouverts de Mistral, conçu avec NVIDIA. Il faut plusieurs cartes de calcul de centre de données pour le faire tourner.",
+   "sources": [
+    "https://mistral.ai/news/mistral-5/",
+    "https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html",
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   ],
+   "confidence": "verified",
+   "notes": "Préversion du 17 déc. 2026, conçue avec NVIDIA. 422 milliards de paramètres, dont 24 actifs à chaque mot (MoE). Poids sur Hugging Face (NemoChonk-Flash-422B-A24B-Preview). Licence « Mistral Ecosystem Open-Weight 5 » (MIT modifiée) : accord séparé exigé au-delà d’un milliard de dollars de chiffre d’affaires annuel ou pour revendre l’accès au modèle (fiche citée par InfoWorld). Matériel : 8 H100, 4 H200 ou 2 B200. 0,025 $ en cache. Mistral Vibe (abonnés payants), API, OpenRouter."
+  },
+  {
+   "id": "mistral-5-nano",
+   "name": "Mistral 5 Nano",
+   "actor": "Mistral",
+   "family": "mistral-5",
+   "replaces": null,
+   "date": "2026-12-17",
+   "status": "preview",
+   "price_in": 0.105,
+   "price_out": 0.3,
+   "context_k": null,
+   "output_k": null,
+   "open_weights": true,
+   "scores": {},
+   "claims": [
+    {
+     "text": "selon Mistral, au niveau de Claude Haiku 5.5 (propos rapportés par TechCrunch)",
+     "source": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+     "text": "selon Mistral, devant Mistral Large 4 sur son test de code interne",
+     "source": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "text": "tourne sur une seule carte NVIDIA de génération Hopper (H100)",
+     "source": "https://mistral.ai/news/mistral-5/"
+    }
+   ],
+   "en_clair": "Le petit modèle ouvert de Mistral, conçu avec NVIDIA. Il tient sur une seule carte de calcul de centre de données : c’est le candidat le plus réaliste pour un serveur local.",
+   "sources": [
+    "https://mistral.ai/news/mistral-5/",
+    "https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html",
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   ],
+   "confidence": "verified",
+   "notes": "Préversion du 17 déc. 2026. 95 milliards de paramètres, dont 7 actifs à chaque mot (MoE). Poids sur Hugging Face (NemoChonk-Nano-95B-A7B-Preview). Même licence que Flash. 0,0125 $ en cache. Mémoire de travail non indiquée dans les pages lues."
   }
  ]
 }

@@ -1,0 +1,457 @@
+{
+ "schema": 2,
+ "date": "2026-12-21",
+ "period": "14 → 21 décembre 2026",
+ "title": "Mistral sort deux modèles ouverts ; Claude Code à mettre à jour avant le 16 février",
+ "description": "Veille IA du 14 au 21 décembre 2026 : Mistral 5 Nano et Flash, Claude Code 2.1.347 à 2.1.353, changement du mode auto le 16 février 2027, Gemini Helium, Skydive d'OpenAI, dictée vocale dans Claude, Perplexity for Engineering. Ce que ça change pour Lynxter.",
+ "lead": "Mistral publie deux modèles ouverts, dont un assez petit pour une seule carte de calcul. Pour nous, une action datée : mettre Claude Code à jour avant le 16 février pour garder le mode auto. Google et OpenAI sortent des nouveautés, hors de notre charte.",
+ "actors_scanned": 10,
+ "en_30s": [
+  "<strong>Mistral</strong> sort en préversion Mistral 5 Nano et Flash, deux modèles ouverts conçus avec NVIDIA. Nano tient sur une seule carte de calcul : un candidat pour notre future infrastructure locale.",
+  "Côté <strong>Claude</strong>, Anthropic demande de mettre à jour ses produits avant le 16 février 2027 pour garder le mode auto de Claude Code. Sept versions de Claude Code sortent, sans faille annoncée.",
+  "<strong>Google</strong> sort Gemini Helium, son modèle rapide pour les gros volumes. <strong>OpenAI</strong> lance Skydive, qui pilote l'ordinateur à la voix, mais pas encore en Europe pour les particuliers."
+ ],
+ "highlights": [
+  "Mistral 5 Nano et Flash : deux modèles ouverts, dont un sur une seule carte de calcul",
+  "Claude Code : mise à jour à faire avant le 16 février pour garder le mode auto",
+  "Gemini Helium et Skydive : les nouveautés de Google et OpenAI, hors charte"
+ ],
+ "pour_lynxter": [
+  {
+   "verdict": "a-faire",
+   "titre": "Mettre Claude Code à jour avant le 16 février 2027 pour garder le mode auto",
+   "pourquoi": "Anthropic annonce un changement du mode auto de Claude Code au 16 février 2027. Il demande de mettre à jour ses produits Claude avant cette date, et de vérifier toute passerelle utilisée. Sans mise à jour, le mode auto risque de ne plus marcher. La mise à jour habituelle de Claude Code suffit.",
+   "qui": "Utilisateurs de Claude Code (développement, support)",
+   "charte": "ok",
+   "items": [
+    "2026-12-21-claude-mode-auto-fevrier",
+    "2026-12-21-claude-code-2-1-347-353"
+   ]
+  },
+  {
+   "verdict": "a-surveiller",
+   "titre": "Mistral 5 Nano : un modèle ouvert qui tient sur une seule carte de calcul",
+   "pourquoi": "Mistral est autorisé par notre charte, et ses modèles ouverts peuvent tourner chez nous. Nano tient sur une seule carte NVIDIA H100 ; Flash en demande huit. Ce sont des préversions. Selon la fiche citée par InfoWorld, un accord séparé n'est exigé qu'au-delà d'un milliard de dollars de chiffre d'affaires. Rien à décider avant la version finale.",
+   "qui": "Direction, développement",
+   "charte": "local",
+   "items": [
+    "2026-12-21-mistral-5-nano-flash"
+   ]
+  },
+  {
+   "verdict": "a-surveiller",
+   "titre": "Claude Code : une règle d'autorisation change pour les tâches automatiques",
+   "pourquoi": "Depuis la 2.1.347, une commande lancée en série sur plusieurs fichiers n'est plus couverte par les autorisations déjà données. En tâche automatique, elle est refusée. Si une de nos routines s'arrête sur une suppression ou une modification de fichiers en série, la cause est probablement là. Aucune faille n'est annoncée.",
+   "qui": "Développement, support",
+   "charte": "ok",
+   "items": [
+    "2026-12-21-claude-code-2-1-347-353"
+   ]
+  },
+  {
+   "verdict": "rien",
+   "titre": "Gemini Helium, Skydive, Perplexity : rien à faire",
+   "pourquoi": "Gemini Helium et Perplexity sont hors de notre charte. Skydive passe par ChatGPT, réservé aux données publiques, et n'est pas encore ouvert en France pour les abonnés Pro. La dictée vocale de Claude reste en bêta et n'est pas proposée aux forfaits Team et Enterprise.",
+   "qui": "—",
+   "charte": null,
+   "items": [
+    "2026-12-21-gemini-helium",
+    "2026-12-21-openai-skydive",
+    "2026-12-21-claude-dictee-voix"
+   ]
+  }
+ ],
+ "modeles": [
+  {
+   "id": "mistral-5-nano",
+   "item": "2026-12-21-mistral-5-nano-flash",
+   "en_clair": "Le petit modèle ouvert de Mistral, conçu avec NVIDIA. Il tient sur une seule carte de calcul de centre de données. Selon Mistral, il est au niveau de Claude Haiku 5.5.",
+   "verdict": "a-surveiller",
+   "pour_nous": "Candidat pour l'infrastructure locale ; préversion."
+  },
+  {
+   "id": "mistral-5-flash",
+   "item": "2026-12-21-mistral-5-nano-flash",
+   "en_clair": "Le grand modèle ouvert de Mistral, pour le code et les agents. Il demande huit cartes de calcul. Selon Mistral, il devance nettement Mistral Large 4 sur son test de code interne.",
+   "verdict": "a-surveiller",
+   "pour_nous": "Trop gros pour un premier serveur local ; à suivre."
+  },
+  {
+   "id": "gemini-helium",
+   "item": "2026-12-21-gemini-helium",
+   "en_clair": "Le modèle rapide de Google pour les gros volumes, dérivé de Gemini Hydrogen et au même prix. Selon Google, il devance Claude Sonnet 5.5 sur 9 de ses 10 tests.",
+   "verdict": "rien",
+   "pour_nous": "Hors du cadre de notre charte."
+  }
+ ],
+ "items": [
+  {
+   "slug": "2026-12-21-mistral-5-nano-flash",
+   "actor": "Mistral",
+   "tag": "lynxter",
+   "theme": "ouvert",
+   "date": "2026-12-17",
+   "title": "Mistral 5 Nano et Flash : deux modèles ouverts, dont un sur une seule carte de calcul",
+   "resume": "Mistral sort en préversion deux modèles ouverts conçus avec NVIDIA, téléchargeables et disponibles dans Mistral Vibe. Nano tient sur une seule carte NVIDIA H100, Flash en demande huit. Selon Mistral, les deux devancent Claude Opus 5.5 sur son test interne d'inspection de modèles CAO.",
+   "pour_nous": {
+    "verdict": "a-surveiller",
+    "texte": "Nano est le premier modèle de Mistral de ce niveau qui tient sur une seule carte : candidat sérieux pour l'infrastructure locale. Attendre la version finale avant tout essai."
+   },
+   "chiffres": [
+    "Nano : 95 milliards de paramètres, dont 7 actifs à chaque mot ; une carte NVIDIA de génération Hopper (H100)",
+    "Flash : 422 milliards de paramètres, dont 24 actifs ; 8 H100, 4 H200 ou 2 B200 ; mémoire de travail d'un million de tokens",
+    "Prix de l'API : Nano 0,105 $ et 0,30 $ par million de tokens ; Flash 0,21 $ et 0,60 $",
+    "Flash : 40,4 à l'indice d'intelligence d'Artificial Analysis (v5.0.2), chiffre repris par Mistral",
+    "Code : 77 % de réussite pour Flash sur 200 vraies modifications du dépôt de Mistral, contre 60 % pour Mistral Large 4, selon Mistral",
+    "Licence « Mistral Ecosystem Open-Weight 5 » (MIT modifiée) : accord séparé au-delà d'un milliard de dollars de chiffre d'affaires annuel ou pour revendre l'accès, selon la fiche citée par InfoWorld",
+    "Poids sur Hugging Face ; aussi dans l'API Mistral et sur OpenRouter ; évaluations de sécurité dites « préliminaires »"
+   ],
+   "sources": [
+    {
+     "label": "mistral.ai — Mistral 5. Nano and Flash (17 déc.)",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "primary": true
+    },
+    {
+     "label": "infoworld.com — Mistral 5 open-weight models put a $1B revenue gate on enterprise use",
+     "url": "https://www.infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html",
+     "primary": false
+    },
+    {
+     "label": "techcrunch.com — Mistral takes aim at China's open AI dominance",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-claude-mode-auto-fevrier",
+   "actor": "Anthropic",
+   "tag": "lynxter",
+   "theme": "outils",
+   "date": "2026-12-18",
+   "title": "Claude Code : le mode auto change le 16 février 2027, une mise à jour est à prévoir",
+   "resume": "Anthropic annonce un changement du mode auto de Claude Code au 16 février 2027. Pour continuer à l'utiliser, il faut mettre à jour ses produits Claude avant cette date. Les équipes qui passent par une passerelle doivent aussi la vérifier.",
+   "pour_nous": {
+    "verdict": "a-faire",
+    "texte": "Avant le 16 février, vérifier que chaque poste qui utilise Claude Code est à jour."
+   },
+   "chiffres": [
+    "Avis classé « Deprecated » dans le journal des nouveautés de Claude, le 18 décembre",
+    "Texte de l'avis : mettre à jour ses produits Claude et vérifier toute passerelle (gateway) avant le 16 février 2027 pour garder le mode auto",
+    "Claude Code 2.1.353 : les installations natives resteront sur leur version, à partir du 6 janvier 2027, si un canal de mise à jour revient en arrière"
+   ],
+   "sources": [
+    {
+     "label": "claude.com — Auto mode changes on February 16, 2027 (18 déc.)",
+     "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-claude-code-2-1-347-353",
+   "actor": "Anthropic",
+   "tag": "lynxter",
+   "theme": "outils",
+   "date": "2026-12-18",
+   "title": "Claude Code 2.1.347 à 2.1.353 : une autorisation plus stricte et des garde-fous contre les effacements",
+   "resume": "Sept versions de Claude Code sortent du 14 au 18 décembre. Une commande lancée en série sur plusieurs fichiers n'est plus couverte par les autorisations existantes, et Claude Code refuse d'effacer le dossier personnel ou le disque entier. Dans le cloud, une tâche planifiée qui échoue peut maintenant envoyer une notification.",
+   "pour_nous": {
+    "verdict": "a-surveiller",
+    "texte": "Si une routine s'arrête sur une suppression ou une modification de fichiers en série, cette nouvelle règle est la piste à vérifier en premier. Sinon, la mise à jour habituelle suffit."
+   },
+   "chiffres": [
+    "2.1.347 (14 déc.) : les règles comme <code>Bash(rm *)</code> ne couvrent plus ces commandes lancées par <code>xargs</code> ; elles demandent un accord, ou sont refusées avec <code>claude -p</code>. Refus de <code>rm</code> sur le dossier personnel, le disque ou un dossier système",
+    "2.1.347 : si <code>CLAUDE_CONFIG_DIR</code> est défini, les instructions de <code>~/.claude</code> ne se chargent plus",
+    "2.1.348 (15 déc.) : Claude ne relance plus une commande ou un agent arrêté après un redémarrage",
+    "2.1.349 (16 déc.) : abonnement aux événements des serveurs MCP (bêta) ; plugin intégré qui cherche dans la documentation de l'API Claude",
+    "2.1.352 (17 déc.) : notification quand une tâche planifiée dans le cloud démarre puis échoue ; fin des connexions DSA et Diffie-Hellman d'origine depuis le cloud au 4 janvier 2027",
+    "2.1.353 (18 déc.) : les skills des serveurs MCP sortent de la bêta ; <code>find</code> avec <code>-prune</code> et <code>-delete</code> est refusé (il effaçait le dossier exclu) ; <code>/rewind</code> n'écrase plus des fichiers d'une autre conversation",
+    "Dates lues sur le registre npm ; contenu lu dans le CHANGELOG du dépôt anthropics/claude-code ; 2.1.350 et 2.1.351 : corrections seulement"
+   ],
+   "sources": [
+    {
+     "label": "code.claude.com — changelog 2.1.347",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-347",
+     "primary": true
+    },
+    {
+     "label": "code.claude.com — changelog 2.1.353",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-353",
+     "primary": true
+    },
+    {
+     "label": "github.com — CHANGELOG de Claude Code",
+     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-gemini-helium",
+   "actor": "Google DeepMind",
+   "tag": "useful",
+   "theme": "modeles",
+   "date": "2026-12-18",
+   "title": "Gemini Helium : le modèle rapide de Google, plus économe au même prix",
+   "resume": "Google sort Gemini Helium, dérivé de Gemini Hydrogen, pour les tâches en grand volume. Il coûte 1,50 $ et 7,50 $ par million de tokens, le même prix que Hydrogen selon la presse. Selon Google, il égale Hydrogen avec plus de 40 % de texte produit en moins, et devance Claude Sonnet 5.5 sur 9 tests sur 10.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Hors du cadre de notre charte : rien à faire."
+   },
+   "chiffres": [
+    "Terminal-Bench 4.1 : 60,0 %, contre 59,7 % pour Gemini Hydrogen et 63,9 % pour Claude Sonnet 5.5, selon Google",
+    "Terminal-Bench Science : 61,0 %, contre 52,9 % pour Hydrogen et 59,9 % pour Sonnet 5.5, selon Google",
+    "AA-Briefcase : 1 753 points Elo, 190 de plus que Hydrogen, selon Google",
+    "Mémoire de travail d'un million de tokens ; sortie jusqu'à 128 000 tokens selon la fiche du modèle",
+    "Appli Gemini, API, AI Studio, Antigravity, AI Mode et Workspace ; aucune date de retrait annoncée pour Hydrogen"
+   ],
+   "sources": [
+    {
+     "label": "blog.google — Introducing Gemini Helium (18 déc.)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "primary": true
+    },
+    {
+     "label": "deepmind.google — Fiche du modèle Gemini Helium",
+     "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+     "primary": true
+    },
+    {
+     "label": "letsdatascience.com — Google releases Gemini Helium at the same price",
+     "url": "https://letsdatascience.com/news/google-releases-gemini-helium-to-replace-hydrogen-at-same-pr-a8b180f1",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-openai-skydive",
+   "actor": "OpenAI",
+   "tag": "useful",
+   "theme": "outils",
+   "date": "2026-12-14",
+   "title": "Skydive : ChatGPT pilote l'ordinateur à la voix, mais pas encore en Europe pour les particuliers",
+   "resume": "Skydive, dans l'appli ChatGPT pour Mac puis Windows, voit l'écran, clique et tape à la place de l'utilisateur, sur simple demande orale. Selon OpenAI, il fait une tâche type en 2 minutes, contre 11 avec l'ancien mode. Il est réservé aux abonnés Pro hors Europe, et aux forfaits Business Premium partout.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Skydive voit tout l'écran : avec ChatGPT, réservé aux données publiques, il ne convient pas à nos postes de travail."
+   },
+   "chiffres": [
+    "Plus de 10 fois plus rapide que le pilotage d'ordinateur actuel de ChatGPT, selon OpenAI ; précision proche sur OSWorld 2.1",
+    "Demande une validation avant d'envoyer un message ou d'effacer des fichiers ; bouger la souris reprend la main",
+    "Images, vidéo et son jamais conservés, selon OpenAI ; un résumé texte peut l'être si un contrôle de sécurité s'alerte",
+    "Windows ajouté le 18 décembre ; arrivée annoncée sans date pour les abonnés Pro de l'Espace économique européen"
+   ],
+   "sources": [
+    {
+     "label": "openai.com — Meet Skydive (14 déc.)",
+     "url": "https://openai.com/index/meet-skydive/",
+     "primary": true
+    },
+    {
+     "label": "techcrunch.com — OpenAI's Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-claude-dictee-voix",
+   "actor": "Anthropic",
+   "tag": "useful",
+   "theme": "outils",
+   "date": "2026-12-17",
+   "title": "Claude : dicter du texte dans n'importe quelle appli, et 60 langues pour la dictée",
+   "resume": "L'appli de bureau Claude permet de dicter du texte dans n'importe quelle appli, en maintenant une touche : c'est quick write, en bêta. La dictée passe de 23 à 60 langues, et le mode vocal de 15 à 50. Quick write n'est pas encore proposé aux forfaits Team et Enterprise.",
+   "chiffres": [
+    "Quick write : bêta sur Free, Pro, Max et Ultra ; macOS, Windows et Linux (X11) ; touche Commande droite ou Ctrl droite",
+    "Réglages › Appli de bureau › Quick write › « Dictate anywhere » ; nettoyage du texte dicté activé par défaut",
+    "Ne marche pas dans les terminaux ni dans les champs de mot de passe",
+    "Traduction orale en direct en bêta sur iPhone et Android, pour Pro, Max et Ultra"
+   ],
+   "sources": [
+    {
+     "label": "claude.com — Dictate with quick write (17 déc.)",
+     "url": "https://claude.com/changelog/dictate-with-quick-write",
+     "primary": true
+    },
+    {
+     "label": "claude.com — Talk instead of type with Claude in more apps and languages",
+     "url": "https://claude.com/resources/articles/talk-instead-of-type",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-claude-sheets-whiteboards",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-12-17",
+   "title": "Claude Sheets et Claude Whiteboards sortent de la bêta",
+   "resume": "Les tableaux et les tableaux blancs créés dans Claude sont en version finale depuis le 17 décembre. Claude Motion, pour les animations, l'est aussi pour Team et Enterprise.",
+   "sources": [
+    {
+     "label": "claude.com — Claude Sheets is now generally available",
+     "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+     "primary": true
+    },
+    {
+     "label": "claude.com — Claude Whiteboards is now generally available",
+     "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-claude-skills-mcp",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-12-18",
+   "title": "Les skills fournies par un serveur MCP sortent de la bêta",
+   "resume": "Un connecteur peut désormais apporter ses propres skills à Claude. C'est actif par défaut sur Pro, Max et Ultra depuis le 18 décembre.",
+   "sources": [
+    {
+     "label": "claude.com — Skills from MCP servers are now generally available",
+     "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-claude-platform-plugins-telemetrie",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-12-16",
+   "title": "Plateforme Claude : l'API des plugins sort de la bêta, un SDK en Rust arrive",
+   "resume": "Pour les développeurs, l'API des plugins et l'export de télémétrie sortent de la bêta, et un SDK en Rust est en bêta. Le SDK Python passe de 2.21 à 2.23.",
+   "chiffres": [
+    "14 déc. : API des plugins hors bêta ; les codes de <code>content_scan.reason</code> passent des tirets aux tirets bas",
+    "16 déc. : OpenTelemetry hors bêta ; « Sign in with Claude » en bêta ; SDK Rust en bêta publique",
+    "18 déc. : images renvoyées par un outil MCP visibles par Claude (bêta) ; certificats en clés P-384, TLS 1.3 exigé « à l'avenir »",
+    "SDK Python 2.21.0 (14 déc.), 2.22.0 (16 déc.) et 2.23.0 (18 déc.)"
+   ],
+   "sources": [
+    {
+     "label": "platform.claude.com — Release notes, 16 décembre",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+     "primary": true
+    },
+    {
+     "label": "github.com — anthropic-sdk-python v2.23.0",
+     "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-anthropic-claude-conjectures",
+   "actor": "Anthropic",
+   "tag": "info",
+   "theme": "autre",
+   "date": "2026-12-18",
+   "title": "Claude Conjectures : 270 hypothèses de biologie proposées par l'IA, à tester",
+   "resume": "Anthropic publie un catalogue de pistes de découverte en biologie, non encore vérifiées par des pairs. Des subventions jusqu'à 100 millions de dollars au total financeront les laboratoires qui les testent.",
+   "sources": [
+    {
+     "label": "anthropic.com — Claude Conjectures",
+     "url": "https://www.anthropic.com/conjectures",
+     "primary": true
+    },
+    {
+     "label": "bbc.com — Anthropic and AI-generated biology conjectures",
+     "url": "https://bbc.com/news/articles/cq8e00j065nro",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-perplexity-engineering",
+   "actor": "Perplexity",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-12-18",
+   "title": "Perplexity lance un agent de programmation, Perplexity for Engineering",
+   "resume": "L'agent passe d'un modèle à l'autre en cours de tâche et travaille sur une machine locale ou distante. Il concurrence Claude Code, mais reste hors de notre charte.",
+   "sources": [
+    {
+     "label": "perplexity.ai — Introducing Perplexity for Engineering",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "primary": true
+    },
+    {
+     "label": "thenextweb.com — Perplexity for Engineering takes on Claude Code and Codex",
+     "url": "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-21-meta-muse-realtime-voice",
+   "actor": "Meta",
+   "tag": "info",
+   "theme": "modeles",
+   "date": "2026-12-18",
+   "title": "Meta ouvre Muse Realtime Voice, son modèle de conversation vocale",
+   "resume": "Meta propose aux développeurs un modèle qui converse à voix haute en temps réel, facturé à la minute. Il est hors de notre charte.",
+   "sources": [
+    {
+     "label": "dev.meta.ai — Introducing Muse Realtime Voice",
+     "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  }
+ ],
+ "rien_de_notable": [
+  "xAI (Grok 4.8 annoncé par Elon Musk pour « la semaine prochaine » ; rien de sorti)",
+  "DeepSeek",
+  "Alibaba / Qwen",
+  "Cursor"
+ ],
+ "sources_footer": [
+  {
+   "label": "mistral.ai — Mistral 5. Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "label": "claude.com — Auto mode changes on February 16, 2027",
+   "url": "https://claude.com/changelog/auto-mode-changes-february-16"
+  },
+  {
+   "label": "code.claude.com/changelog",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-353"
+  },
+  {
+   "label": "blog.google — Introducing Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "label": "openai.com — Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+   "label": "claude.com — Dictate with quick write",
+   "url": "https://claude.com/changelog/dictate-with-quick-write"
+  }
+ ],
+ "prev": {
+  "href": "2026-12-14.html",
+  "title": "OpenAI sort GPT-6.3 Astra ; Claude retire Dispatch de Cowork"
+ }
+}

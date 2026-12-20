@@ -1,6 +1,117 @@
 {
   "briefs": [
     {
+      "date": "2026-12-21",
+      "filename": "2026-12-21.html",
+      "items_count": 12,
+      "by_tag": {
+        "lynxter": 3,
+        "useful": 3,
+        "info": 6
+      },
+      "by_actor": {
+        "Mistral": 1,
+        "Anthropic": 7,
+        "Google": 1,
+        "OpenAI": 1,
+        "Perplexity": 1,
+        "Meta": 1
+      },
+      "mode": "hebdomadaire",
+      "title": "Mistral sort deux modèles ouverts ; Claude Code à mettre à jour avant le 16 février",
+      "highlights": [
+        "Mistral 5 Nano et Flash : deux modèles ouverts, dont un sur une seule carte de calcul",
+        "Claude Code : mise à jour à faire avant le 16 février pour garder le mode auto",
+        "Gemini Helium et Skydive : les nouveautés de Google et OpenAI, hors charte"
+      ],
+      "items": [
+        {
+          "slug": "2026-12-21-mistral-5-nano-flash",
+          "title": "Mistral 5 Nano et Flash : deux modèles ouverts, dont un sur une seule carte de calcul",
+          "primary_url": "https://mistral.ai/news/mistral-5/",
+          "tag": "lynxter",
+          "actor": "Mistral"
+        },
+        {
+          "slug": "2026-12-21-claude-mode-auto-fevrier",
+          "title": "Claude Code : le mode auto change le 16 février 2027, une mise à jour est à prévoir",
+          "primary_url": "https://claude.com/changelog/auto-mode-changes-february-16",
+          "tag": "lynxter",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-21-claude-code-2-1-347-353",
+          "title": "Claude Code 2.1.347 à 2.1.353 : une autorisation plus stricte et des garde-fous contre les effacements",
+          "primary_url": "https://code.claude.com/docs/en/changelog#2-1-347",
+          "tag": "lynxter",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-21-gemini-helium",
+          "title": "Gemini Helium : le modèle rapide de Google, plus économe au même prix",
+          "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "tag": "useful",
+          "actor": "Google DeepMind"
+        },
+        {
+          "slug": "2026-12-21-openai-skydive",
+          "title": "Skydive : ChatGPT pilote l'ordinateur à la voix, mais pas encore en Europe pour les particuliers",
+          "primary_url": "https://openai.com/index/meet-skydive/",
+          "tag": "useful",
+          "actor": "OpenAI"
+        },
+        {
+          "slug": "2026-12-21-claude-dictee-voix",
+          "title": "Claude : dicter du texte dans n'importe quelle appli, et 60 langues pour la dictée",
+          "primary_url": "https://claude.com/changelog/dictate-with-quick-write",
+          "tag": "useful",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-21-claude-sheets-whiteboards",
+          "title": "Claude Sheets et Claude Whiteboards sortent de la bêta",
+          "primary_url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-21-claude-skills-mcp",
+          "title": "Les skills fournies par un serveur MCP sortent de la bêta",
+          "primary_url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-21-claude-platform-plugins-telemetrie",
+          "title": "Plateforme Claude : l'API des plugins sort de la bêta, un SDK en Rust arrive",
+          "primary_url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-21-anthropic-claude-conjectures",
+          "title": "Claude Conjectures : 270 hypothèses de biologie proposées par l'IA, à tester",
+          "primary_url": "https://www.anthropic.com/conjectures",
+          "tag": "info",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-21-perplexity-engineering",
+          "title": "Perplexity lance un agent de programmation, Perplexity for Engineering",
+          "primary_url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "tag": "info",
+          "actor": "Perplexity"
+        },
+        {
+          "slug": "2026-12-21-meta-muse-realtime-voice",
+          "title": "Meta ouvre Muse Realtime Voice, son modèle de conversation vocale",
+          "primary_url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+          "tag": "info",
+          "actor": "Meta"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "filename": "2026-12-14.html",
       "items_count": 13,

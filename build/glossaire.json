@@ -691,6 +691,43 @@
       ],
       "cs": true,
       "def": "Indique que seuls 3 milliards de paramètres travaillent à chaque mot, même si le modèle en compte beaucoup plus au total."
+    },
+    {
+      "id": "gpu",
+      "label": "GPU (carte de calcul)",
+      "match": [
+        "GPU",
+        "H100"
+      ],
+      "cs": true,
+      "def": "Carte de calcul spécialisée qui fait tourner les modèles d’IA. Les H100 et H200 de NVIDIA sont les modèles courants dans les centres de données."
+    },
+    {
+      "id": "cao",
+      "label": "CAO",
+      "match": [
+        "CAO"
+      ],
+      "cs": true,
+      "def": "Conception assistée par ordinateur : les logiciels qui servent à dessiner en 3D une pièce avant de la fabriquer."
+    },
+    {
+      "id": "dictee",
+      "label": "Dictée (quick write)",
+      "match": [
+        "quick write",
+        "Quick write"
+      ],
+      "def": "Fonction de l’appli de bureau Claude : on parle en maintenant une touche, et le texte s’écrit là où se trouve le curseur, dans n’importe quelle appli."
+    },
+    {
+      "id": "nvidia",
+      "label": "NVIDIA",
+      "match": [
+        "NVIDIA"
+      ],
+      "cs": true,
+      "def": "Fabricant américain des cartes de calcul (GPU) qui font tourner la plupart des modèles d’IA."
     }
   ]
 }
