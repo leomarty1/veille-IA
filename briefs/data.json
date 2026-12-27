@@ -1,6 +1,95 @@
 {
   "briefs": [
     {
+      "date": "2026-12-28",
+      "filename": "2026-12-28.html",
+      "items_count": 9,
+      "by_tag": {
+        "lynxter": 3,
+        "useful": 1,
+        "info": 5
+      },
+      "by_actor": {
+        "Anthropic": 2,
+        "Mistral": 2,
+        "OpenAI": 2,
+        "Google": 2,
+        "Meta": 1
+      },
+      "mode": "hebdomadaire",
+      "title": "Claude Opus 5.6 et Sonnet 5.6 au même prix ; Mistral signale une intrusion dans Vibe",
+      "highlights": [
+        "Claude Opus 5.6 et Sonnet 5.6 : plus forts, au même prix",
+        "Mistral Vibe : intrusion dans des espaces créés début novembre",
+        "GPT-Ada d'OpenAI : réservé à quelques invités"
+      ],
+      "items": [
+        {
+          "slug": "2026-12-28-claude-opus-sonnet-5-6",
+          "title": "Claude Opus 5.6 et Sonnet 5.6 : nettement meilleurs en code, au même prix",
+          "primary_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "tag": "lynxter",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-28-claude-code-2-1-354-358",
+          "title": "Claude Code 2.1.354 à 2.1.358 : Opus 5.6 et Sonnet 5.6 deviennent les modèles par défaut",
+          "primary_url": "https://code.claude.com/docs/en/changelog#2-1-354",
+          "tag": "lynxter",
+          "actor": "Anthropic"
+        },
+        {
+          "slug": "2026-12-28-mistral-vibe-intrusion",
+          "title": "Mistral Vibe : un intrus a accédé à des espaces de travail créés début novembre",
+          "primary_url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+          "tag": "lynxter",
+          "actor": "Mistral"
+        },
+        {
+          "slug": "2026-12-28-openai-gpt-ada-voyager",
+          "title": "GPT-Ada : OpenAI réserve son nouveau modèle à quelques invités",
+          "primary_url": "https://openai.com/index/voyager/",
+          "tag": "useful",
+          "actor": "OpenAI"
+        },
+        {
+          "slug": "2026-12-28-mistral-discovery",
+          "title": "Mistral Discovery : une équipe de recherche scientifique",
+          "primary_url": "https://mistral.ai/news/mistral-discovery/",
+          "tag": "info",
+          "actor": "Mistral"
+        },
+        {
+          "slug": "2026-12-28-google-antigravity-mobile",
+          "title": "Google Antigravity arrive sur Android et iPhone",
+          "primary_url": "https://antigravity.google/blog/antigravity-mobile/",
+          "tag": "info",
+          "actor": "Google DeepMind"
+        },
+        {
+          "slug": "2026-12-28-google-agent-surveillance",
+          "title": "Google ajoute un agent qui surveille les autres agents",
+          "primary_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "tag": "info",
+          "actor": "Google DeepMind"
+        },
+        {
+          "slug": "2026-12-28-meta-muse-network",
+          "title": "Meta relie entre eux les agents Muse de ses utilisateurs",
+          "primary_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "tag": "info",
+          "actor": "Meta"
+        },
+        {
+          "slug": "2026-12-28-chatgpt-finance-astra",
+          "title": "ChatGPT pour la finance passe sur GPT-6.3 Astra",
+          "primary_url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "tag": "info",
+          "actor": "OpenAI"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "filename": "2026-12-21.html",
       "items_count": 12,

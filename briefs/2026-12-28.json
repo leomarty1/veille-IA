@@ -1,0 +1,376 @@
+{
+ "schema": 2,
+ "date": "2026-12-28",
+ "period": "21 → 28 décembre 2026",
+ "title": "Claude Opus 5.6 et Sonnet 5.6 au même prix ; Mistral signale une intrusion dans Vibe",
+ "description": "Veille IA du 21 au 28 décembre 2026 : Claude Opus 5.6 et Sonnet 5.6, Claude Code 2.1.354 à 2.1.358, intrusion dans Mistral Vibe, GPT-Ada d'OpenAI sur invitation, Antigravity sur téléphone, Mistral Discovery. Ce que ça change pour Lynxter.",
+ "lead": "Anthropic sort Claude Opus 5.6 et Sonnet 5.6, nettement meilleurs et au même prix. Claude Code les utilise désormais par défaut : à vérifier sur nos routines. Mistral prévient d'une intrusion dans des espaces Vibe créés début novembre. OpenAI réserve son nouveau modèle à quelques invités.",
+ "actors_scanned": 10,
+ "en_30s": [
+  "<strong>Anthropic</strong> sort Claude Opus 5.6 et Sonnet 5.6, au même prix que les versions 5.5. Selon Anthropic, Opus passe de 31 % à 56 % sur son test de code au réglage courant. Claude Code les prend par défaut.",
+  "<strong>Mistral</strong> prévient par e-mail d'un accès non autorisé à des espaces de travail Vibe créés les 3 et 4 novembre. Les clés et mots de passe laissés dedans sont à changer.",
+  "<strong>OpenAI</strong> réserve GPT-Ada, son nouveau modèle, à quelques invités. <strong>Google</strong> sort Antigravity sur téléphone et <strong>Meta</strong> relie ses agents Muse entre eux : rien pour nous."
+ ],
+ "highlights": [
+  "Claude Opus 5.6 et Sonnet 5.6 : plus forts, au même prix",
+  "Mistral Vibe : intrusion dans des espaces créés début novembre",
+  "GPT-Ada d'OpenAI : réservé à quelques invités"
+ ],
+ "pour_lynxter": [
+  {
+   "verdict": "a-faire",
+   "titre": "Si Mistral Vibe a servi les 3 ou 4 novembre : changer les clés qui y étaient",
+   "pourquoi": "Mistral prévient d'un accès non autorisé à des espaces Vibe créés ces deux jours-là. Le code, les fichiers et les clés présents ont pu être lus ; le vol n'est pas établi. Si l'un de nous a utilisé Vibe ces jours-là, changer ces mots de passe et clés. Vérifier aussi l'accès donné à Mistral sur GitHub.",
+   "qui": "Toute personne qui a utilisé Mistral Vibe début novembre",
+   "charte": "ok",
+   "items": [
+    "2026-12-28-mistral-vibe-intrusion"
+   ]
+  },
+  {
+   "verdict": "a-tester",
+   "titre": "Vérifier nos routines sur Claude Opus 5.6, devenu le modèle par défaut",
+   "pourquoi": "Nos routines tournent sur Opus 5.5. Opus 5.6 coûte le même prix, et Claude Code le choisit désormais par défaut, sauf sur le forfait Enterprise. Le réglage d'effort repart à « moyen ». Relire le prochain rapport de chaque routine. Pour revenir en arrière, il suffit de choisir Opus 5.5.",
+   "qui": "Développement, support (routines)",
+   "charte": "ok",
+   "items": [
+    "2026-12-28-claude-opus-sonnet-5-6",
+    "2026-12-28-claude-code-2-1-354-358"
+   ]
+  },
+  {
+   "verdict": "a-tester",
+   "titre": "Essayer Sonnet 5.6 sur une tâche simple, pour deux fois moins cher",
+   "pourquoi": "Sonnet 5.6 coûte moitié moins qu'Opus. Selon Anthropic, il fait 47 % sur son test de code au réglage courant, contre 56 % pour Opus 5.6. Un essai sur une routine sans données sensibles dira s'il suffit. Les limites d'usage sont doublées jusqu'au 3 janvier sur les forfaits payants éligibles.",
+   "qui": "Développement, support",
+   "charte": "ok",
+   "items": [
+    "2026-12-28-claude-opus-sonnet-5-6"
+   ]
+  },
+  {
+   "verdict": "rien",
+   "titre": "GPT-Ada, Antigravity, Muse : rien à faire",
+   "pourquoi": "GPT-Ada est réservé à des invités d'OpenAI. Antigravity (Google) et Muse (Meta) sont hors de notre charte. Mistral Discovery est une équipe de recherche, sans produit à essayer.",
+   "qui": "—",
+   "charte": null,
+   "items": [
+    "2026-12-28-openai-gpt-ada-voyager",
+    "2026-12-28-google-antigravity-mobile",
+    "2026-12-28-meta-muse-network"
+   ]
+  }
+ ],
+ "modeles": [
+  {
+   "id": "claude-opus-5-6",
+   "item": "2026-12-28-claude-opus-sonnet-5-6",
+   "en_clair": "Le nouveau modèle haut de gamme d'Anthropic, au même prix qu'Opus 5.5. Selon Anthropic, il passe de 31 % à 56 % sur son test de code au réglage courant.",
+   "verdict": "a-tester",
+   "pour_nous": "Remplaçant direct d'Opus 5.5 dans nos routines."
+  },
+  {
+   "id": "claude-sonnet-5-6",
+   "item": "2026-12-28-claude-opus-sonnet-5-6",
+   "en_clair": "Le modèle intermédiaire d'Anthropic, deux fois moins cher qu'Opus. Selon Anthropic, il passe de 15 % à 47 % sur son test de code au réglage courant.",
+   "verdict": "a-tester",
+   "pour_nous": "Candidat pour les tâches simples, à moindre coût."
+  },
+  {
+   "id": "gpt-ada",
+   "item": "2026-12-28-openai-gpt-ada-voyager",
+   "en_clair": "Un modèle d'OpenAI réservé à quelques entreprises et laboratoires invités. Pas de prix ni d'accès public.",
+   "verdict": "rien",
+   "pour_nous": "Inaccessible, et hors de notre usage de ChatGPT."
+  }
+ ],
+ "items": [
+  {
+   "slug": "2026-12-28-claude-opus-sonnet-5-6",
+   "actor": "Anthropic",
+   "tag": "lynxter",
+   "theme": "modeles",
+   "date": "2026-12-21",
+   "title": "Claude Opus 5.6 et Sonnet 5.6 : nettement meilleurs en code, au même prix",
+   "resume": "Anthropic sort deux nouveaux modèles, au même prix que les versions 5.5. Selon Anthropic, au réglage courant, Opus passe de 31 % à 56 % sur son test de code, et Sonnet de 15 % à 47 %. Des garde-fous renvoient certaines demandes sensibles vers un modèle plus ancien.",
+   "pour_nous": {
+    "verdict": "a-tester",
+    "texte": "Nos routines tournent sur Opus 5.5 : passer à 5.6 ne change pas le prix. Sonnet 5.6, deux fois moins cher, mérite un essai sur une tâche simple."
+   },
+   "chiffres": [
+    "Prix inchangés : Opus 5.6 à 4 $ / 20 $ par M tokens, Sonnet 5.6 à 2 $ / 10 $ ; mode rapide d'Opus 5.6 à 8 $ / 40 $, d'abord sur Google Cloud",
+    "FrontierCode 2.0 (effort maximal) : 57,6 % pour Opus 5.6, 52,1 % pour Sonnet 5.6, 44,1 % pour GPT-6.3 Astra, selon Anthropic",
+    "Terminal-Bench 4.1 : 73,0 % pour Opus 5.6, 67,9 % pour Sonnet 5.6, 67,3 % pour GPT-6.3 Astra, selon Anthropic",
+    "Indice Artificial Analysis v5.1 au réglage moyen : 59 pour Opus 5.6 contre 45 pour Opus 5.5 ; 49 pour Sonnet 5.6 contre 28 pour Sonnet 5.5",
+    "BenchCAD 2.1 (raisonnement visuel, avec outils) : 91,4 % pour Opus 5.6, 82,0 % pour Sonnet 5.6 ; aucun score concurrent publié",
+    "Le tableau de l'annonce ne compare pas aux versions 5.5 : les chiffres « avant / après » viennent de ses graphiques",
+    "Modèles <code>claude-opus-5-6</code> et <code>claude-sonnet-5-6</code> ; mémoire de travail d'un million de tokens ; réflexion toujours active",
+    "Disponibles sur les forfaits payants, AWS, Google Cloud et Microsoft Foundry ; Sonnet 5.6 devient le modèle du forfait gratuit",
+    "Garde-fous en biologie, cybersécurité, cryptographie et entraînement de grands modèles ; Anthropic annonce moins de 0,5 % de demandes concernées",
+    "Limites d'usage doublées du 21 décembre au 3 janvier sur les forfaits payants éligibles ; Opus 5.5 et Sonnet 5.5 restent disponibles"
+   ],
+   "sources": [
+    {
+     "label": "anthropic.com — Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (21 déc.)",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "primary": true
+    },
+    {
+     "label": "androidauthority.com — Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same",
+     "url": "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/",
+     "primary": false
+    },
+    {
+     "label": "finance.yahoo.com — Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-28-claude-code-2-1-354-358",
+   "actor": "Anthropic",
+   "tag": "lynxter",
+   "theme": "outils",
+   "date": "2026-12-24",
+   "title": "Claude Code 2.1.354 à 2.1.358 : Opus 5.6 et Sonnet 5.6 deviennent les modèles par défaut",
+   "resume": "Cinq versions de Claude Code sortent du 21 au 24 décembre. La 2.1.354 passe sur Opus 5.6 et Sonnet 5.6, sauf sur le forfait Enterprise, où un administrateur doit les activer. Les choix de modèle 5.5 enregistrés passent en 5.6, et l'effort repart à « moyen ».",
+   "pour_nous": {
+    "verdict": "a-tester",
+    "texte": "Après la mise à jour, vérifier que nos routines tournent normalement et relire le réglage d'effort. Aucune faille n'est annoncée."
+   },
+   "chiffres": [
+    "2.1.354 (21 déc.) : Opus 5.6 et Sonnet 5.6 par défaut « sur la plupart des forfaits et fournisseurs » ; retour possible avec <code>/model claude-opus-5-5</code>",
+    "2.1.354 : sur Enterprise, les deux modèles sont d'abord désactivés et le défaut reste Opus 5.5",
+    "2.1.354 : le nouvel Opus par défaut demande la conservation des données, sauf organisation confirmée en « zéro conservation » ; <code>ANTHROPIC_DEFAULT_OPUS_MODEL</code> permet de rester sur Opus 5.5",
+    "2.1.354 : effort et seuil de compaction réglés pour 5.5 ne sont pas repris ; Sonnet 5.6 renvoie une erreur si <code>CLAUDE_CODE_EXTRA_BODY</code> coupe la réflexion",
+    "2.1.354 : <code>/loop</code> et les rappels ne tournent plus deux fois avec deux fenêtres ouvertes ; <code>claude -p</code> n'arrête plus les sous-agents après 10 minutes",
+    "2.1.355 à 2.1.357 (22-23 déc.) : corrections seulement ; 2.1.358 (24 déc.) : mode auto sous Windows, commandes <code>rm</code> dans Git Bash"
+   ],
+   "sources": [
+    {
+     "label": "code.claude.com — changelog 2.1.354",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-354",
+     "primary": true
+    },
+    {
+     "label": "code.claude.com — changelog 2.1.358",
+     "url": "https://code.claude.com/docs/en/changelog#2-1-358",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-28-mistral-vibe-intrusion",
+   "actor": "Mistral",
+   "tag": "lynxter",
+   "theme": "outils",
+   "date": "2026-12-24",
+   "title": "Mistral Vibe : un intrus a accédé à des espaces de travail créés début novembre",
+   "resume": "Mistral prévient par e-mail certains utilisateurs d'un accès non autorisé à des espaces Vibe créés les 3 et 4 novembre. Le code, les fichiers, les historiques et les clés qui s'y trouvaient ont pu être lus. Sans annonce officielle : l'e-mail est rapporté par la presse, Mistral n'a rien publié.",
+   "pour_nous": {
+    "verdict": "a-faire",
+    "texte": "Si l'un de nous a utilisé Vibe les 3 ou 4 novembre : changer les mots de passe et clés qu'il y a laissés, et vérifier l'accès de Mistral sur GitHub."
+   },
+   "chiffres": [
+    "E-mail de Mistral daté du 24 décembre, selon ActuIA ; date de découverte de l'intrusion non communiquée",
+    "Concerne les espaces temporaires de Vibe Work et Vibe Code créés les 3 et 4 novembre ; rien de ce qui a été partagé après le 4 novembre",
+    "Données exposées possibles : code venu de GitHub, fichiers envoyés, historiques, mots de passe et clés présents ; le vol n'est pas établi",
+    "Conseils relayés : changer les clés, révoquer l'appli Mistral dans GitHub, relire les modifications poussées depuis le 3 novembre",
+    "Nombre de personnes touchées inconnu"
+   ],
+   "sources": [
+    {
+     "label": "actuia.com — Mistral AI warns some Vibe users of an intrusion in early November",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "primary": false
+    },
+    {
+     "label": "frenchbreaches.com — Cyberattack at Mistral AI",
+     "url": "https://frenchbreaches.com/en/blog/cyberattack-at-mistral-ai-the-french-artificial-intelligence-giant-alerts-its-users",
+     "primary": false
+    }
+   ],
+   "has_primary": false
+  },
+  {
+   "slug": "2026-12-28-openai-gpt-ada-voyager",
+   "actor": "OpenAI",
+   "tag": "useful",
+   "theme": "modeles",
+   "date": "2026-12-21",
+   "title": "GPT-Ada : OpenAI réserve son nouveau modèle à quelques invités",
+   "resume": "OpenAI lance Voyager, un programme sur invitation qui ouvre GPT-Ada à des entreprises et laboratoires choisis. Même les abonnés payants de ChatGPT n'y ont pas accès, et aucun prix n'est publié. Selon OpenAI, il devance GPT-6.3 Astra sur l'entraînement de modèles et la conception de puces.",
+   "pour_nous": {
+    "verdict": "rien",
+    "texte": "Inaccessible pour nous, et ChatGPT reste réservé aux données publiques."
+   },
+   "chiffres": [
+    "PostTrainBench Lite : 84,35 % contre 73,22 % pour GPT-6.3 Astra, selon la fiche de sécurité d'OpenAI",
+    "GPQA Diamond : 96,97 % contre 96,6 % ; un peu en dessous de GPT-6.3 Astra sur MLE-Bench Revised (97,33 contre 97,54)",
+    "Accès via Codex, l'API ou des partenaires, pour les invités seulement ; aucune mémoire de travail ni prix publiés",
+    "Le même jour, OpenAI ouvre GPT-6.2 Cyber, pour la recherche de failles, à des organisations approuvées",
+    "Pages d'OpenAI non lues directement : chiffres repris de Tech Times et LLM Stats"
+   ],
+   "sources": [
+    {
+     "label": "openai.com — Voyager (21 déc.)",
+     "url": "https://openai.com/index/voyager/",
+     "primary": true
+    },
+    {
+     "label": "techtimes.com — OpenAI Voyager opens GPT-Ada model to select firms",
+     "url": "https://www.techtimes.com/articles/332845/20261222/openai-voyager-opens-gpt-ada-model-select-firms-may-take-share-their-revenue.htm",
+     "primary": false
+    },
+    {
+     "label": "llm-stats.com — GPT-Ada launch",
+     "url": "https://llm-stats.com/blog/research/gpt-ada-launch",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-28-mistral-discovery",
+   "actor": "Mistral",
+   "tag": "info",
+   "theme": "autre",
+   "date": "2026-12-22",
+   "title": "Mistral Discovery : une équipe de recherche scientifique",
+   "resume": "Mistral crée une équipe d'une douzaine de chercheurs, avec le CNRS, l'INRIA et le CERN. Selon Mistral, Mistral 5 Flash fait 42 sur 42 aux Olympiades de maths 2026, pour moins d'un dollar.",
+   "sources": [
+    {
+     "label": "mistral.ai — Mistral Discovery (22 déc.)",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "primary": true
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-28-google-antigravity-mobile",
+   "actor": "Google DeepMind",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-12-21",
+   "title": "Google Antigravity arrive sur Android et iPhone",
+   "resume": "L'outil de programmation par agents de Google a maintenant une appli pour téléphone. On y lance des agents à distance, on suit leur travail et on valide leurs actions.",
+   "sources": [
+    {
+     "label": "antigravity.google — Antigravity mobile",
+     "url": "https://antigravity.google/blog/antigravity-mobile/",
+     "primary": true
+    },
+    {
+     "label": "9to5google.com — Google Antigravity on Android and iPhone",
+     "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-28-google-agent-surveillance",
+   "actor": "Google DeepMind",
+   "tag": "info",
+   "theme": "outils",
+   "date": "2026-12-21",
+   "title": "Google ajoute un agent qui surveille les autres agents",
+   "resume": "Google DeepMind ajoute un garde qui bloque les actions risquées des agents, comme les consignes piégées cachées dans une page. Il arrive dans le mode auto d'Antigravity et dans l'appli Gemini.",
+   "sources": [
+    {
+     "label": "deepmind.google — Bringing real-time security oversight to AI agents",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "primary": true
+    },
+    {
+     "label": "aiweekly.co — Google DeepMind rolls out real-time security oversight agent",
+     "url": "https://aiweekly.co/alerts/google-deepmind-rolls-out-real-time-security-oversight-agent-cuts-successful",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-28-meta-muse-network",
+   "actor": "Meta",
+   "tag": "info",
+   "theme": "autre",
+   "date": "2026-12-21",
+   "title": "Meta relie entre eux les agents Muse de ses utilisateurs",
+   "resume": "Avec Muse Network, les agents de deux amis peuvent travailler ensemble, sur invitation et avec l'accord des deux. Des espaces partagés servent aux projets communs, comme un voyage.",
+   "sources": [
+    {
+     "label": "about.fb.com — Muse Network: Connect Your Muses",
+     "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+     "primary": true
+    },
+    {
+     "label": "analyticsindiamag.com — Meta Launches Muse Network",
+     "url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  },
+  {
+   "slug": "2026-12-28-chatgpt-finance-astra",
+   "actor": "OpenAI",
+   "tag": "info",
+   "theme": "entreprise",
+   "date": "2026-12-22",
+   "title": "ChatGPT pour la finance passe sur GPT-6.3 Astra",
+   "resume": "La version de ChatGPT pour les métiers de la finance utilise maintenant GPT-6.3 Astra. Selon OpenAI, elle réussit 50,9 % de 56 tâches internes, contre 46,8 % pour Claude Fable 5.2.",
+   "sources": [
+    {
+     "label": "openai.com — ChatGPT for Financial Services updates",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "primary": true
+    },
+    {
+     "label": "aiweekly.co — OpenAI puts GPT-6.3 Astra inside ChatGPT for Financial Services",
+     "url": "https://aiweekly.co/alerts/openai-puts-gpt-63-astra-inside-chatgpt-for-financial-services",
+     "primary": false
+    }
+   ],
+   "has_primary": true
+  }
+ ],
+ "rien_de_notable": [
+  "xAI",
+  "DeepSeek",
+  "Alibaba / Qwen",
+  "Cursor",
+  "Perplexity",
+  "Cohere"
+ ],
+ "sources_footer": [
+  {
+   "label": "anthropic.com — Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "label": "code.claude.com/changelog",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-354"
+  },
+  {
+   "label": "actuia.com — Mistral AI warns some Vibe users of an intrusion",
+   "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/"
+  },
+  {
+   "label": "openai.com — Voyager",
+   "url": "https://openai.com/index/voyager/"
+  },
+  {
+   "label": "mistral.ai — Mistral Discovery",
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  }
+ ],
+ "prev": {
+  "href": "2026-12-21.html",
+  "title": "Mistral sort deux modèles ouverts ; Claude Code à mettre à jour avant le 16 février"
+ }
+}

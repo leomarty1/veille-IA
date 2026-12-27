@@ -728,6 +728,34 @@
       ],
       "cs": true,
       "def": "Fabricant américain des cartes de calcul (GPU) qui font tourner la plupart des modèles d’IA."
+    },
+    {
+      "id": "cnrs",
+      "label": "CNRS",
+      "match": [
+        "CNRS"
+      ],
+      "cs": true,
+      "def": "Centre national de la recherche scientifique : le grand organisme public de recherche français."
+    },
+    {
+      "id": "inria",
+      "label": "INRIA",
+      "match": [
+        "INRIA",
+        "Inria"
+      ],
+      "cs": true,
+      "def": "Institut public français de recherche en informatique et en mathématiques appliquées."
+    },
+    {
+      "id": "cern",
+      "label": "CERN",
+      "match": [
+        "CERN"
+      ],
+      "cs": true,
+      "def": "Laboratoire européen de physique des particules, près de Genève."
     }
   ]
 }

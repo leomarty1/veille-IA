@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "note": "Chaque chiffre porte sa source. official:true = publié par l'éditeur du modèle (ou par un autre éditeur reprenant un chiffre officiel) ; official:false = estimation tierce. Prix : tarif API standard en $ par million de tokens."
  },
  "families": {
@@ -273,6 +273,11 @@
    "name": "Mistral 5",
    "actor": "Mistral",
    "tier": "ouvert"
+  },
+  "gpt-ada": {
+   "name": "GPT-Ada",
+   "actor": "OpenAI",
+   "tier": "special"
   }
  },
  "benchmarks": {
@@ -551,6 +556,54 @@
    "unit": "%",
    "what": "Terminal-Bench 4.1 rejoué par Artificial Analysis avec son propre protocole : à ne pas comparer à la version des éditeurs.",
    "short": "Terminal-Bench 4.1-AA"
+  },
+  "frontiercode-2-0-medium": {
+   "name": "FrontierCode 2.0 (effort moyen)",
+   "unit": "%",
+   "what": "Le test de code FrontierCode 2.0, passé avec un effort de réflexion moyen, le réglage courant.",
+   "short": "FrontierCode 2.0 (moyen)"
+  },
+  "aa-index-5-1": {
+   "name": "Indice Artificial Analysis v5.1",
+   "unit": "pts",
+   "what": "Note globale d'Artificial Analysis, qui fait la moyenne de plusieurs tests.",
+   "short": "Indice AA 5.1"
+  },
+  "aa-index-5-1-medium": {
+   "name": "Indice Artificial Analysis v5.1 (effort moyen)",
+   "unit": "pts",
+   "what": "La note globale d'Artificial Analysis, avec un effort de réflexion moyen.",
+   "short": "Indice AA 5.1 (moyen)"
+  },
+  "automationbench-1-5": {
+   "name": "AutomationBench 1.5",
+   "unit": "%",
+   "what": "Version 1.5 du test de Zapier : mener seul des tâches de bureau à travers des outils.",
+   "short": "AutomationBench 1.5"
+  },
+  "harvey-lab-2": {
+   "name": "Harvey LAB 2.0",
+   "unit": "Elo",
+   "what": "Tâches juridiques de Harvey ; classement Elo, plus haut est mieux.",
+   "short": "Harvey LAB 2.0"
+  },
+  "healthbench-pro": {
+   "name": "HealthBench Professional",
+   "unit": "%",
+   "what": "Questions médicales de niveau professionnel, score brut mesuré par Artificial Analysis.",
+   "short": "HealthBench Pro"
+  },
+  "benchcad-2-1": {
+   "name": "BenchCAD 2.1 (avec outils)",
+   "unit": "%",
+   "what": "Test classé « raisonnement visuel » par Anthropic, passé avec outils.",
+   "short": "BenchCAD 2.1"
+  },
+  "robodojo-sim": {
+   "name": "RoboDojo Sim",
+   "unit": "%",
+   "what": "Pilotage de robots en simulation ; scores mesurés par Anthropic.",
+   "short": "RoboDojo Sim"
   }
  },
  "models": [
@@ -4885,6 +4938,18 @@
      "official": false,
      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
      "note": "chiffre publié par OpenAI dans l’annonce de GPT-6.3 Astra (effort moyen), pas par l’éditeur du modèle"
+    },
+    "frontiercode-2-0-medium": {
+     "value": 31,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "graphique de l’annonce d’Opus 5.6"
+    },
+    "aa-index-5-1-medium": {
+     "value": 45,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "graphique de l’annonce d’Opus 5.6"
     }
    },
    "claims": [
@@ -5104,6 +5169,18 @@
      "value": 56.9,
      "official": true,
      "source": "https://www.anthropic.com/claude-haiku-5-5"
+    },
+    "frontiercode-2-0-medium": {
+     "value": 15,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "graphique de l’annonce de Sonnet 5.6"
+    },
+    "aa-index-5-1-medium": {
+     "value": 28,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "graphique de l’annonce de Sonnet 5.6"
     }
    },
    "claims": [
@@ -6357,6 +6434,240 @@
    ],
    "confidence": "verified",
    "notes": "Préversion du 17 déc. 2026. 95 milliards de paramètres, dont 7 actifs à chaque mot (MoE). Poids sur Hugging Face (NemoChonk-Nano-95B-A7B-Preview). Même licence que Flash. 0,0125 $ en cache. Mémoire de travail non indiquée dans les pages lues."
+  },
+  {
+   "id": "claude-opus-5-6",
+   "name": "Claude Opus 5.6",
+   "actor": "Anthropic",
+   "family": "claude-opus",
+   "replaces": "claude-opus-5-5",
+   "date": "2026-12-21",
+   "status": "ga",
+   "price_in": 4,
+   "price_out": 20,
+   "context_k": 1000,
+   "output_k": null,
+   "open_weights": false,
+   "scores": {
+    "frontiercode-2-0": {
+     "value": 57.6,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "effort xhigh"
+    },
+    "frontiercode-2-0-medium": {
+     "value": 56,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "terminal-bench-4-1": {
+     "value": 73,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "terminal-bench-science": {
+     "value": 79.3,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "aa-index-5-1": {
+     "value": 65,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "effort max ; chiffre d’Artificial Analysis repris par Anthropic"
+    },
+    "aa-index-5-1-medium": {
+     "value": 59,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "automationbench-1-5": {
+     "value": 63,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "harvey-lab-2": {
+     "value": 2219,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "healthbench-pro": {
+     "value": 76.7,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "benchcad-2-1": {
+     "value": 91.4,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "robodojo-sim": {
+     "value": 82.2,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "mesuré par Anthropic"
+    }
+   },
+   "claims": [
+    {
+     "text": "même prix au token qu’Opus 5.5 (4 $ / 20 $ par M tokens) ; mode rapide 8 $ / 40 $, jusqu’à 2,5 fois plus vite, d’abord sur Google Cloud",
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "redécouverte de failles connues (test interne, garde-fous coupés) : 91,2 % ; science des matériaux (test interne, effort moyen) : 46 contre 33 pour Opus 5.5",
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "garde-fous en biologie, cybersécurité, cryptographie et entraînement de grands modèles : les demandes bloquées sont redirigées vers un modèle plus ancien ; moins de 0,5 % des demandes concernées selon Anthropic",
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "modèle Opus par défaut de Claude Code depuis la 2.1.354 sur la plupart des forfaits ; sur Enterprise, désactivé tant qu’un administrateur ne l’active pas",
+     "source": "https://code.claude.com/docs/en/changelog#2-1-354"
+    }
+   ],
+   "en_clair": "Le nouveau modèle haut de gamme d’Anthropic, au même prix qu’Opus 5.5. Selon Anthropic, il passe de 31 % à 56 % sur son test de code au réglage courant.",
+   "sources": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://code.claude.com/docs/en/changelog#2-1-354",
+    "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/"
+   ],
+   "confidence": "verified",
+   "notes": "Sorti le 21 déc. 2026 (page d’Anthropic). API claude-opus-5-6 ; applis Claude (forfaits payants), AWS, Google Cloud, Microsoft Foundry. Mémoire de travail 1 M tokens selon le changelog de Claude Code ; sortie maximale non précisée. Réflexion toujours active. Le tableau de l’annonce ne compare pas à Opus 5.5 : les chiffres « nouveau contre ancien » viennent de ses graphiques (effort moyen)."
+  },
+  {
+   "id": "claude-sonnet-5-6",
+   "name": "Claude Sonnet 5.6",
+   "actor": "Anthropic",
+   "family": "claude-sonnet",
+   "replaces": "claude-sonnet-5-5",
+   "date": "2026-12-21",
+   "status": "ga",
+   "price_in": 2,
+   "price_out": 10,
+   "context_k": 1000,
+   "output_k": null,
+   "open_weights": false,
+   "scores": {
+    "frontiercode-2-0": {
+     "value": 52.1,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "effort xhigh"
+    },
+    "frontiercode-2-0-medium": {
+     "value": 47,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "terminal-bench-4-1": {
+     "value": 67.9,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "terminal-bench-science": {
+     "value": 74.9,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "aa-index-5-1": {
+     "value": 59,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "chiffre d’Artificial Analysis repris par Anthropic"
+    },
+    "aa-index-5-1-medium": {
+     "value": 49,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "automationbench-1-5": {
+     "value": 50,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "harvey-lab-2": {
+     "value": 2109,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "healthbench-pro": {
+     "value": 76.1,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "benchcad-2-1": {
+     "value": 82,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "robodojo-sim": {
+     "value": 59.6,
+     "official": true,
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "mesuré par Anthropic"
+    }
+   },
+   "claims": [
+    {
+     "text": "même prix au token que Sonnet 5.5 (2 $ / 10 $ par M tokens), deux fois moins cher qu’Opus",
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "nouveau modèle par défaut du forfait gratuit de claude.ai",
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "dans Claude Code, environ 10 % plus cher que Sonnet 5.5 aux réglages par défaut ; l’effort « bas » réduit le coût",
+     "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "la réflexion ne peut plus être coupée : une demande qui la désactive renvoie une erreur",
+     "source": "https://code.claude.com/docs/en/changelog#2-1-354"
+    }
+   ],
+   "en_clair": "Le modèle intermédiaire d’Anthropic, deux fois moins cher qu’Opus. Selon Anthropic, il passe de 15 % à 47 % sur son test de code au réglage courant.",
+   "sources": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://code.claude.com/docs/en/changelog#2-1-354",
+    "https://www.digitaltrends.com/computing/anthropic-claude-opus-5-6-sonnet-5-6-launch/"
+   ],
+   "confidence": "verified",
+   "notes": "Sorti le 21 déc. 2026 (page d’Anthropic). API claude-sonnet-5-6 ; défaut du forfait gratuit ; AWS, Google Cloud, Microsoft Foundry. Mémoire de travail 1 M tokens selon le changelog de Claude Code ; sortie maximale non précisée."
+  },
+  {
+   "id": "gpt-ada",
+   "name": "GPT-Ada",
+   "actor": "OpenAI",
+   "family": "gpt-ada",
+   "replaces": null,
+   "date": "2026-12-21",
+   "status": "restricted",
+   "price_in": null,
+   "price_out": null,
+   "context_k": null,
+   "output_k": null,
+   "open_weights": false,
+   "scores": {},
+   "claims": [
+    {
+     "text": "accès sur invitation (programme Voyager), même pas ouvert aux abonnés payants de ChatGPT ; aucun prix publié",
+     "source": "https://www.techtimes.com/articles/332845/20261222/openai-voyager-opens-gpt-ada-model-select-firms-may-take-share-their-revenue.htm"
+    },
+    {
+     "text": "selon OpenAI (fiche de sécurité), 84,35 % contre 73,22 % pour GPT-6.3 Astra sur PostTrainBench Lite, un test d’entraînement de modèles",
+     "source": "https://llm-stats.com/blog/research/gpt-ada-launch"
+    }
+   ],
+   "en_clair": "Un modèle d’OpenAI réservé à quelques entreprises et laboratoires invités. Pas de prix ni d’accès public.",
+   "sources": [
+    "https://openai.com/index/voyager/",
+    "https://deploymentsafety.openai.com/gpt-ada",
+    "https://www.techtimes.com/articles/332845/20261222/openai-voyager-opens-gpt-ada-model-select-firms-may-take-share-their-revenue.htm",
+    "https://llm-stats.com/blog/research/gpt-ada-launch"
+   ],
+   "confidence": "uncertain",
+   "notes": "Annoncé le 21 déc. 2026. Pages d’OpenAI non lues directement (accès refusé depuis la routine) : faits repris de Tech Times et LLM Stats, qui citent l’annonce Voyager et la fiche de sécurité. Accès via Codex, l’API ou des partenaires, pour les invités seulement."
   }
  ]
 }
